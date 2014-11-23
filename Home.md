@@ -4,4 +4,4 @@
 
 --- MeowJS Dictionnary
 
---- Crazy Gists
+--- <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Crazy-Gists">Crazy Gists</a>
