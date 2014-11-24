@@ -1,6 +1,6 @@
 <b>Welcome to the MeowJS wiki!</b>
 
---- MeowJS Documentation
+--- <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Docs">MeowJS Documentation</a>
 
 --- MeowJS Dictionnary
 
