@@ -1,6 +1,6 @@
 1. Fundamentals
-<br>
+<br> <br> 
 2. Understanding how MeowJS works?
-<br>
+<br> <br>
 3. Understanding how MeowJS is built?
 <br>
