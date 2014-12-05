@@ -1,0 +1,28 @@
+<b>[add project title] <br><br>
+Synopsis<br><br>
+I Introduction <br><i>
+· Project overview <br>
+· Objective <br>
+· Block diagram <br> <br></i>
+II Literature Survey<br><br>
+III System Analysis<br><i>
+· Problem Statement<br>
+· Non Functional requirements<br>
+· Proposed work<br>
+· Hardware specification<br>
+· Software specification<br>
+· Technologies used<br><br></i>
+IV System Design <br><i>
+· Architecture diagram<br>
+· Modules – overall data flow diagram<br>
+· Data flow diagrams<br><br></i>
+V System implementation<i><br>
+· Implementation details<br>
+· Pseudo code<br><br></i>
+VI Results and statistics<br><i>
+· Experiments<br>
+· Testing<br>
+· Results<br>
+<br>
+Conclusion and Future enhancements</b><br><br>
+Note:- The phase 1 *does not include* proposed system implementation results.
