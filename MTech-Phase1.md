@@ -1,5 +1,5 @@
 <b>[add project title] <br><br>
-Synopsis<br><br>
+<a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Synopsis"Synopsis</a><br><br>
 I Introduction <br><i>
 · Project overview <br>
 · Objective <br>
