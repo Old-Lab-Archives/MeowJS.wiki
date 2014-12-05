@@ -1,1 +1,0 @@
-Click here to go wiki-homepage --- <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki">Shoot</a>
