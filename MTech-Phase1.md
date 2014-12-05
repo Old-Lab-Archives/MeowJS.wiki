@@ -1,7 +1,7 @@
 <b>[add project title] <br><br>
 <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Synopsis">Synopsis</a><br><br>
 I Introduction <br><i>
-· Project overview <br>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Project-Overview">Project overview</a> <br>
 · Objective <br>
 · Block diagram <br> <br></i>
 II Literature Survey<br><br>
