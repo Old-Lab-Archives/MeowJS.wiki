@@ -2,7 +2,7 @@
 <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Synopsis">Synopsis</a><br><br>
 I Introduction <br><i>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Project-Overview">Project overview</a> <br>
-· Objective <br>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Project-Objective">Objective</a> <br>
 · Block diagram <br> <br></i>
 II Literature Survey<br><br>
 III System Analysis<br><i>
