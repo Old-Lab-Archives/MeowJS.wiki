@@ -1,5 +1,5 @@
 <b>Aim of the project:</b><br>
-<p>To build a better web optimization solution that will increase the performance rate by analyzing the problem issues through comparison of previous works and find solutions for extending it towards the future works.</p>
+<p>To build a better web optimization solution that will increase the performance rate by analyzing the problem issues through comparison of previous works and find solutions by extending it towards the future works.</p>
 <b>Scope of the project:</b><br>
 <p>From understanding the aim of the project, the scope of the project is determined.</p>
 <b><i>1. Project Planning:-</b></i><br>
