@@ -25,4 +25,4 @@ VI Results and statistics<br><i>
 · Results<br>
 <br>
 Conclusion and Future enhancements</b><br><br>
-Note:- The phase 1 *does not include* proposed system implementation results.
+Note:- The phase 1 *does not include* proposed system implementation and proposed system results.
