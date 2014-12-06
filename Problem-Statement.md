@@ -18,8 +18,8 @@
 --- Addressing and Analyzing the redundancy isues as a result of compression/decompression.<br>
 (i) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Spatial-Redundancy">Spatial redundancy</a><br>
 (ii) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Coding-Redundancy">Coding redundancy</a><br>
-(iii) Spectral redundancy<br>
-(iv) Psycho visual redundancy<br>
+(iii) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Spectral-Redundancy">Spectral redundancy</a><br>
+(iv) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Psycho-Visual-Redundancy">Psycho visual redundancy</a><br>
 (v) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Temporal-Redundancy">Temporal redundancy</a><br>
 --- Addressing and Analyzing the practical issues in web browsers as a case study.<br>
 --- Addressing and Analyzing the problems faced by websites affecting their web performance as a case study.<br>
