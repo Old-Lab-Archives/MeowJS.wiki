@@ -1,0 +1,2 @@
+<br>
+The Psycho-Visual redundancy is an issue that occurs while compressing fonts, images and videos. <br>Also, when we zoom-in or full-screen-view, then the view gets blurred especially affecting colour view and pixels too.
