@@ -8,7 +8,7 @@
 --- To address the performance problems faced during Online Gaming.
 </p>
 <p>
-<b>Problem Analysis:-</b><br><br>
+<b>Problem Analysis:-</b><p>
 --- Addressing and Analyzing the existing compression algorithms and limitations<br>
 --- Addressing and Analyzing the compression/decompression issues in text, images, audio and video.<br>
 (i) Analysis of problems faced in Text<br>
@@ -23,7 +23,7 @@
 --- Addressing and Analyzing the practical issues in web browsers as a case study.<br>
 --- Addressing and Analyzing the problems faced by websites affecting their web performance as a case study.<br>
 --- Addressing and Analyzing the performance problems faced during Online Gaming.
-</p>
+</p></p>
 <p>
 <b>Problem Solutions:-</b>
 </p>
