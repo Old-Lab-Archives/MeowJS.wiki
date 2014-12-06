@@ -9,7 +9,7 @@
 </p>
 <p>
 <b>Problem Analysis:-</b><p>
---- Addressing and Analyzing the existing compression algorithms and limitations<br>
+--- <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Existing-Algorithms">Addressing and Analyzing the existing compression algorithms and limitations</a><br>
 --- Addressing and Analyzing the compression/decompression issues in text, images, audio and video.<br>
 (i) Analysis of problems faced in Text<br>
 (ii) Analysis of problems faced in Images<br>
