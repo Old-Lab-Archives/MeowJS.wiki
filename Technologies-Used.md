@@ -16,3 +16,5 @@ For mobile:- Windows Phone 8, Symbian <br><br>
 (vi) Web Browsers: Microsoft Internet Explorer 11, Google Chrome 39, Mozilla Firefox 34<br>
 (vii) Project Drafting: Microsoft OneNote 2013<br>
 (viii) Presentation: Microsoft Powerpoint 2013<br>
+(ix) PDF technology:- Adobe 11.0.09 <br>
+(x) Web Hosting Server: Linux hosting, CloudFlare <br>
