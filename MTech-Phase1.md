@@ -1,4 +1,4 @@
-<b>[add project title] <br><br>
+<b>Optimizing the Performance of Web Browsers through Web Compression <br><br>
 <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Synopsis">Synopsis</a><br><br>
 I Introduction <br><i>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Project-Overview">Project overview</a> <br>
