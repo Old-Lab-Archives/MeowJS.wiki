@@ -13,7 +13,8 @@ The response time is the amount of time that it takes to render and load all the
 Stability is the stable flow of data without getting interfered, where the input data passes to the destination without any loss and without sudden timeout.
 <br><br>
 <b>2. Operating constraints</b><br>
-Run-Time constraints:-
+Run-Time constraints:-<br>
+Run-time constraints refers to the level of complexity. The run-time constraints will not be complex and follows feasible implementation.
 <br><br>
 <b>3. Platform constraints</b><br><br>
 <b>4. Accuracy and Precision</b><br><br>
