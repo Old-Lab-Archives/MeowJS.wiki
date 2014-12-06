@@ -9,7 +9,7 @@ III System Analysis<br><i>
 · Problem Statement<br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Non-Functional-requirements">Non Functional requirements</a><br>
 · Proposed work<br>
-· Hardware specification<br>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Hardware-Specification">Hardware specification</a><br>
 · Software specification<br>
 · Technologies used<br><br></i>
 IV System Design <br><i>
