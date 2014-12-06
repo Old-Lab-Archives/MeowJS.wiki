@@ -1,10 +1,16 @@
 <br>
 <b>1. Performance requirements</b><br>
 (i) Efficiency:-<br>
+The algorithm mechanism boosts the effiency in optimizing the speed and memory.
+Also, the efficiency optimizes the computer data storage as well as the data communications.<br>
 (ii) Effectiveness:-<br>
+The effectiveness achieves the accuracy and tasks during transmission of data and optimization of data.<br>
 (iii) Scalability:-<br>
+The scalability is performed under the areas of distributed systems, where the performance continues to increase reducing the complexity between the throughput and latency.<br>
 (iv) Response time:-<br>
-(v) Stability:-
+The response time is the amount of time that it takes to render and load all the page contents, where the reduction of time would be a good advantage.<br>
+(v) Stability:-<br>
+Stability is the stable flow of data without getting interfered, where the input data passes to the destination without any loss and without sudden timeout.
 <br><br>
 <b>2. Operating constraints</b><br>
 Run-Time constraints:-
