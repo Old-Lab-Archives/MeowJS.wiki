@@ -82,8 +82,20 @@ JPEG2000 algorithm:
 <br>
 --- CodeStream
 </p><p>
-5. PNG (Portable Network Graphics)
-<br>
+5. PNG (Portable Network Graphics)<br>
+<p></p>
+6. TIFF (Tagged Image File Format)<br>
+<p></p>
+7. BMP (Microsoft Windows BitMap)<br>
+<p></p>
+8. GIF (Graphics Interchange Format)<br>
+<p></p>
+9. WMP (Microsoft Windows MetaFile)<br>
+<p></p>
+10. PCX (PC Paint Brush file format) <br>
+<p></p>
+11. BPG (Better Portable Graphics)<br>
+<p></p>
 <p>
 <b>Analyzing the faced during Image Coding:</b>
 <p>
