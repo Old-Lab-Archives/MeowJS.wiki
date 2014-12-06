@@ -96,6 +96,7 @@ JPEG2000 algorithm:
 <p></p>
 11. BPG (Better Portable Graphics)<br>
 <p></p>
+<br>
 <p>
 <b>Analyzing the faced during Image Coding:</b>
 <p>
