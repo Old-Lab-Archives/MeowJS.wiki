@@ -20,8 +20,8 @@ V System implementation<i><br>
 · Existing Implementation details<br>
 · Existing Pseudo code<br><br></i>
 VI Results and statistics<br><i>
-· Experiments<br>
-· Testing<br>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Experiments">Experiments</a><br>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Testing">Testing</a><br>
 · Results<br></i>
 <br>Conclusion and Future enhancements</b><br><br>
 Note:- The phase 1 *does not include* proposed system implementation and proposed system results.
