@@ -18,3 +18,4 @@ For mobile:- Windows Phone 8, Symbian <br><br>
 (viii) Presentation: Microsoft Powerpoint 2013<br>
 (ix) PDF technology:- Adobe 11.0.09 <br>
 (x) Web Hosting Server: Linux hosting, CloudFlare <br>
+(xi) Benchmarks used: V8, SunSpider <br>
