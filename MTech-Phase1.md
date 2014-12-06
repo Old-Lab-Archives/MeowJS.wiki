@@ -7,7 +7,7 @@ I Introduction <br><i>
 II Literature Survey<br><br>
 III System Analysis<br><i>
 · Problem Statement<br>
-· Non Functional requirements<br>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Non-Functional-requirements">Non Functional requirements</a><br>
 · Proposed work<br>
 · Hardware specification<br>
 · Software specification<br>
