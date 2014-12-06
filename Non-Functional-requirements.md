@@ -20,7 +20,9 @@ Run-time constraints refers to the level of complexity. The run-time constraints
 There will be no specific platform restrictions. The web platform requires a Javascript enabled web browser.
 Any operating systems platform with network-enabled connection can be used.
 <br><br>
-<b>4. Accuracy and Precision</b><br><br>
+<b>4. Accuracy and Precision</b><br>
+The accuracy and precision refers to the possibilities of systematic errors and random errors. The bug-free version is built without any systematic errors nor random errors.
+<br><br>
 <b>5. Modifiability</b><br><br>
 <b>6. Portability</b><br>
 The portability is well efficient, where it can be used in any mobiles or tablets or laptop from anywhere.
