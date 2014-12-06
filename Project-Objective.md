@@ -8,6 +8,7 @@ Total number of Project Phases:- 2<br>
 Duration per phase:- 6 months<br>
 <b><i>2. Goal of the Project:-</b></i><br>
 (i) To enhance the web performance by reducing the network latency and time delay.<br>
-(ii) To make web page faster through scripts.<br>
+(ii) To make web pages faster through scripts.<br>
 (iii) To control the caching issues.<br>
 (iv) To reduce overhead and overflow.<br>
+(v) To successfully pre-fetch/fetch, pre-load/load and pre-render/render web pages.
