@@ -16,10 +16,15 @@ Stability is the stable flow of data without getting interfered, where the input
 Run-Time constraints:-<br>
 Run-time constraints refers to the level of complexity. The run-time constraints will not be complex and follows feasible implementation.
 <br><br>
-<b>3. Platform constraints</b><br><br>
+<b>3. Platform constraints</b><br>
+There will be no specific platform restrictions. The web platform requires a Javascript enabled web browser.
+Any operating systems platform with network-enabled connection can be used.
+<br><br>
 <b>4. Accuracy and Precision</b><br><br>
 <b>5. Modifiability</b><br><br>
-<b>6. Portability</b><br><br>
+<b>6. Portability</b><br>
+The portability is well efficient, where it can be used in any mobiles or tablets or laptop from anywhere.
+<br><br>
 <b>7. Reliability</b><br><br>
 <b>8. Security</b><br><br>
 <b>9. Usability</b><br><br>
