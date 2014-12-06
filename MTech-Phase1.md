@@ -14,7 +14,7 @@ III System Analysis<br><i>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Technologies-Used">Technologies used</a><br><br></i>
 IV System Design <br><i>
 · Architecture diagram<br>
-· Modules – overall data flow diagram<br>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Modules">Modules</a> – overall data flow diagram<br>
 · Data flow diagrams<br><br></i>
 V System implementation<i><br>
 · Implementation details<br>
