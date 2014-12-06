@@ -29,16 +29,26 @@ The modifiability provides stronger flexibility, where the code can be modified 
 <b>6. Portability</b><br>
 The portability is well efficient, where it can be used in any mobiles or tablets or laptop from anywhere.
 <br><br>
-<b>7. Reliability</b><br><br>
-<b>8. Security</b><br><br>
-<b>9. Usability</b><br><br>
-<b>10. Fault tolerance</b><br><br>
-<b>11. Interoperability </b><br><br>
+<b>7. Reliability</b><br>
+The reliability is strong that prevents overhead, crash failures and transmission failures.
+<br><br>
+<b>8. Security</b><br>
+The work will be implemented in a web browser and it is not vulnerable or contains any virus.
+<br><br>
+<b>9. Usability</b><br>
+The work is developed keeping in mind to provide user-friendliness, where any user will find it easy to understand and enjoy using it.
+<br><br>
+<b>10. Fault tolerance</b><br>
+The fault tolerance mechanism is maximum, which will not affect the computer operations and systems.
+<br><br>
+<b>11. Interoperability </b><br>
+The interoperability of using it in other systems having different platforms and it is open to any standards without restrictions.
+<br><br>
 <b>12. Maintainability</b><br>
 The maintainability provides a retaining environment with the ability to restore and modify anything in future.
 <br><br>
 <b>13. Extensibility</b><br>
-The advantage of extending the work is possible especially in the areas of mobile-first cloud-first, wearable technology, IoT, WebRTC, Web browsers future, WWW future and also, in quantum technology.
+The extension of the work is possible towards the future aspects especially in the areas of mobile-first cloud-first, wearable technology, IoT, WebRTC, Web browsers future, WWW future and also, in quantum technology.
 <br><br>
 <b>14. Supportability</b><br>
 The supportability regarding installing, configuring and implementing will be provided.
