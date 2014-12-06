@@ -1,0 +1,2 @@
+<br>
+The spatial redundancy is related to predictive issues, where this problem occurs when too many nodes are present and this causes confusion in finding nearest neighbor node. But, this could be solved through our new parameter hidden markov web. Also, Bitmasking for web is mainly focused to promote the speed.
