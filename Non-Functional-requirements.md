@@ -37,6 +37,11 @@ The portability is well efficient, where it can be used in any mobiles or tablet
 <b>12. Maintainability</b><br>
 The maintainability provides a retaining environment with the ability to restore and modify anything in future.
 <br><br>
-<b>13. Extensibility</b><br><br>
-<b>14. Supportability</b><br><br>
+<b>13. Extensibility</b><br>
+The advantage of extending the work is possible especially in the areas of mobile-first cloud-first, wearable technology, IoT, WebRTC, Web browsers future, WWW future and also, in quantum technology.
+<br><br>
+<b>14. Supportability</b><br>
+The supportability regarding installing, configuring and implementing will be provided.
+<br><br>
 <b>15. Legal rights</b><br>
+The research work is opensource and it's work holds an online license under GNU GPL v2.0.
