@@ -1,0 +1,1 @@
+<br>Temporal redundancy is a common issue that happens in "Live Video Streaming". 
