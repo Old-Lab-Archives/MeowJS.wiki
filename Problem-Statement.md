@@ -1,4 +1,4 @@
-<b>Problem Definition:-</b>
+<br><b>Problem Definition:-</b>
 <p>
 --- To address the exisitng algorithms and limitations.<br>
 --- To address the compression/decompression issues in text, images, audio and video.<br>
@@ -16,10 +16,11 @@
 (iii) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Analysis-of-problems-faced-in-Audio">Analysis of problems faced in Audio</a><br>
 (iv) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Analysis-of-problems-faced-in-Video">Analysis of problems faced in Video</a><br>
 --- Addressing and Analyzing the redundancy isues as a result of compression/decompression.<br>
-(i) Spatial redundancy<br>
-(ii) Coding redundancy<br>
+(i) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Spatial-Redundancy">Spatial redundancy</a><br>
+(ii) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Coding-Redundancy">Coding redundancy</a><br>
 (iii) Spectral redundancy<br>
 (iv) Psycho visual redundancy<br>
+(v) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Temporal-Redundancy">Temporal redundancy</a><br>
 --- Addressing and Analyzing the practical issues in web browsers as a case study.<br>
 --- Addressing and Analyzing the problems faced by websites affecting their web performance as a case study.<br>
 --- Addressing and Analyzing the performance problems faced during Online Gaming.
