@@ -1,14 +1,21 @@
 <b>1. Understanding the components of a web browser:- </b><br><br>
 [add figure]<br><br>
 Components of the web browser:-<p></p>
-(a) Layout Engine<br>
-(b) Rendering Engine<br>
-(c) User Interface <br>
-(d) Javascript Engine<br>
-(e) Network layer<br>
-(f) Storage<br>
-(g) Operating System Interface
-<br><br>
+(a) Layout Engine
+<p>The layout engine takes the input from the browser by means of URL bar, search box, mouse clicks and key presses thereby passing them to the rendering engine.</p>
+(b) Rendering Engine<p>
+The rendering engine takes HTML code and interprets it into what we see visually. For instance, a tag would be interpreted by the rendering engine as a set of instructions.</p>
+(c) User Interface <p>
+The user interface is the visual presentation of controls in the browser.</p>
+(d) Javascript Engine<p>
+The Javascript engine takes JavaScript code, parses it, executes it and returns the results.</p>
+(e) Network layer<p>
+The network layer is a function of the browser that happens behind the scenes and handles the  network functions such as encryption, HTTP as well as FTP requests and all network settings such as timeouts and the handling of HTTP status codes.</p>
+(f) Storage<p>
+The storage includes cached files, cookies and recently browsers that have updated the ability to store data and objects created with JavaScript.</p>
+(g) Operating System Interface<p>
+The Operating System Interface provides the interaction between web browser and operating system.</p>
+<br>
 <b>2. Understanding the mechanism of how the web pages are displayed in the web browser:-</b><br><br>
 [add figure]<br><br>
 <b>Step-by-Step Mechanism:</b><br>
