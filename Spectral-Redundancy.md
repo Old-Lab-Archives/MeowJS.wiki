@@ -1,0 +1,1 @@
+<br>The spectral redundancy is an issue where the colours are affected during compression process and while reconstructing them (un-compression), resulting in losing some originality.
