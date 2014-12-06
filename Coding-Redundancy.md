@@ -1,0 +1,1 @@
+The code redundancy is one of the major issue that can be solved by introducing range coding (encoding/decoding), which is a faster arithmetic coding mechanism.
