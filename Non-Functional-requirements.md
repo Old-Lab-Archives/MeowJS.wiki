@@ -16,4 +16,9 @@ Run-Time constraints:-
 <b>7. Reliability</b><br><br>
 <b>8. Security</b><br><br>
 <b>9. Usability</b><br><br>
-<b>10. Legal rights</b><br>
+<b>10. Fault tolerance</b><br><br>
+<b>11. Interoperability </b><br><br>
+<b>12. Maintainability</b><br><br>
+<b>13. Extensibility</b><br><br>
+<b>14. Supportability</b><br><br>
+<b>15. Legal rights</b><br>
