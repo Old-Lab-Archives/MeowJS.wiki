@@ -13,8 +13,8 @@
 --- Addressing and Analyzing the compression/decompression issues in text, images, audio and video.<br>
 (i) Analysis of problems faced in Text<br>
 (ii) Analysis of problems faced in Images<br>
-(iii) Analysis of problems faced in Audio<br>
-(iv) Analysis of problems faced in Video<br>
+(iii) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Analysis-of-problems-faced-in-Audio">Analysis of problems faced in Audio</a><br>
+(iv) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Analysis-of-problems-faced-in-Video">Analysis of problems faced in Video</a><br>
 --- Addressing and Analyzing the redundancy isues as a result of compression/decompression.<br>
 (i) Spatial redundancy<br>
 (ii) Coding redundancy<br>
