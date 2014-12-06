@@ -11,7 +11,7 @@ III System Analysis<br><i>
 · Proposed work<br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Hardware-Specification">Hardware specification</a><br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Software-Specifications">Software specification</a><br>
-· Technologies used<br><br></i>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Technologies-Used">Technologies used</a><br><br></i>
 IV System Design <br><i>
 · Architecture diagram<br>
 · Modules – overall data flow diagram<br>
