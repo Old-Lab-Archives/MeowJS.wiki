@@ -21,8 +21,6 @@
 (iii) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Spectral-Redundancy">Spectral redundancy</a><br>
 (iv) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Psycho-Visual-Redundancy">Psycho visual redundancy</a><br>
 (v) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Temporal-Redundancy">Temporal redundancy</a><br>
---- Case Study: <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Case-Study:-Addressing-and-Analyzing-the-practical-issues-in-web-browsers">Addressing and Analyzing the practical issues in web browsers</a>.<br>
---- Case Study: Addressing and Analyzing the problems faced by websites affecting their web performance.<br>
 --- Addressing and Analyzing the performance problems faced during Online Gaming.
 </p></p>
 <p>
