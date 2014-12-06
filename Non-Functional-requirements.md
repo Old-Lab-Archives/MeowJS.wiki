@@ -23,7 +23,9 @@ Any operating systems platform with network-enabled connection can be used.
 <b>4. Accuracy and Precision</b><br>
 The accuracy and precision refers to the possibilities of systematic errors and random errors. The bug-free version is built without any systematic errors nor random errors.
 <br><br>
-<b>5. Modifiability</b><br><br>
+<b>5. Modifiability</b><br>
+The modifiability provides stronger flexibility, where the code can be modified with ease.
+<br><br>
 <b>6. Portability</b><br>
 The portability is well efficient, where it can be used in any mobiles or tablets or laptop from anywhere.
 <br><br>
@@ -32,7 +34,9 @@ The portability is well efficient, where it can be used in any mobiles or tablet
 <b>9. Usability</b><br><br>
 <b>10. Fault tolerance</b><br><br>
 <b>11. Interoperability </b><br><br>
-<b>12. Maintainability</b><br><br>
+<b>12. Maintainability</b><br>
+The maintainability provides a retaining environment with the ability to restore and modify anything in future.
+<br><br>
 <b>13. Extensibility</b><br><br>
 <b>14. Supportability</b><br><br>
 <b>15. Legal rights</b><br>
