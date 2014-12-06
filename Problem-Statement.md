@@ -12,7 +12,7 @@
 --- <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Existing-Algorithms">Addressing and Analyzing the existing compression algorithms and limitations</a><br>
 --- Addressing and Analyzing the compression/decompression issues in text, images, audio and video.<br>
 (i) Analysis of problems faced in Text<br>
-(ii) Analysis of problems faced in Images<br>
+(ii) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Analysis-of-problems-faced-in-Images">Analysis of problems faced in Images</a><br>
 (iii) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Analysis-of-problems-faced-in-Audio">Analysis of problems faced in Audio</a><br>
 (iv) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Analysis-of-problems-faced-in-Video">Analysis of problems faced in Video</a><br>
 --- Addressing and Analyzing the redundancy isues as a result of compression/decompression.<br>
