@@ -4,7 +4,7 @@ I Introduction <br><i>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Project-Overview">Project overview</a> <br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Project-Objective">Objective</a> <br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Block-Diagram">Block diagram</a> <br> <br></i>
-II Literature Survey<br><br>
+II <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Literature-Survey">Literature Survey</a><br><br>
 III System Analysis<br><i>
 · Problem Statement<br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Non-Functional-requirements">Non Functional requirements</a><br>
