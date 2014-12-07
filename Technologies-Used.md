@@ -10,7 +10,7 @@ For mobile:- Windows Phone 8, Symbian <br><br>
 <b>(b) Software Enviroments used:</b><br>
 (i) Software Development Tools used:<br>
 --- Coding tool: Sublime Text 3 <br>
---- Run-time tools: Cygwin, Git, npm <br>
+--- Run-time tools: Cygwin, Git, node <br>
 (ii) Scripting: Javascript<br>
 (iii) Compilers: JSbin online compiler, Google Traceur<br>
 (iv) Cloud Technology: Google BigQuery, Microsoft OneDrive<br>
