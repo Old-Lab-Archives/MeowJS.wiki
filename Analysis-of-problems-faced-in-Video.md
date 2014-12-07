@@ -1,32 +1,32 @@
-<b>Overview of Video coding:</b><p>
-The following steps followed in video coding:--</p>
+<b>Overview of Video coding:<p>
+Understanding the mechanism followed in video coding:--</b></p>
 <b>(a) Video Encoding</b>
 <br>
-(i) Block matching
+Step 1: Block matching
 <br>
-(ii) Loop filter
+Step 2: Loop filter
 <br>
-(iii) Prediction mode
+Step 3: Prediction mode
 <br>
-(iv) Prediction error
+Step 4: Prediction error
 <br>
-(v) DCT
+Step 5: DCT
 <br>
-(vi) Quantization
+Step 6: Quantization
 <br><br>
 <b>(b) Video Decoding</b>
 <br>
-(vii) Inverse quantization
+Step 7: Inverse quantization
 <br>
-(viii) VL encoding
+Step 8: VL encoding
 <br>
-(ix) Multiplexing
+Step 9: Multiplexing
 <br>
-(x) Channel encoding
+Step 10: Channel encoding
 <br>
-(xi) Inverse DCT
+Step 11: Inverse DCT
 <br>
-(xii) Reconstruction
+Step 12: Reconstruction
 <br><br>
 <b>Analyzing the issues faced during video coding:</b>
 <p>
