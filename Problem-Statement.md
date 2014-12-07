@@ -37,3 +37,8 @@ So, how the process works?<br>
 The chrominance pixel is placed over the image pixel and centroid is placed in the center of the chrominance pixel. The pixel or color alignment is done in the ratio of H:V:T, where H=Chrominance resolution horizontal, V=Chrominance resolution vertical and T=Chrominance resolution total.
 Depending upon the alignment, the subsampling pattern is done where it is being arranged accordingly for chrominance-sample (occupies center) and no-chrominance-sample (or luma-sample, which occupies the rest).
 </p>
+<p>
+In text compression, there were supporting existing mechanism that follows lossless compression. Other than text, it follows lossy compression for images and videos. In videos, the frames were mostly affected and whereas in images, the colours and pixels are affected.
+Yet, there is no strong lossless supporting mechanisms for images and videos.
+So, "combining lossless and lossy gives us an hybrid solution that will turn out to be lossless".
+</p>
