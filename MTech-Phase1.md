@@ -13,7 +13,7 @@ III System Analysis<br><i>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Software-Specifications">Software specification</a><br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Technologies-Used">Technologies used</a><br><br></i>
 IV System Design <br><i>
-· Architecture diagram<br>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Architecture">Architecture diagram</a><br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Modules">Modules</a> – overall data flow diagram<br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Data-Flow-Diagram">Data flow diagrams</a><br><br></i>
 V System implementation<i><br>
