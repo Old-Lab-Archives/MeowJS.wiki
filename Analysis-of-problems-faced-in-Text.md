@@ -16,3 +16,5 @@ The text rendering follows the following strategies such as,<br>
 3. Grayscale rendering, where anti-aliasing is used to improve this rendering strategy.<br>
 4. Sub-pixel rendering, where an highlighted pixel is rendered instead of a whole text pixel.
 </p>
+<p>The rendering issues causes in the unicode area, where it results blank after timeout in-case if fails to load. The delay occurs depending upon the fonts. The issue is common in graphical/animated fonts. Though, there are improvements, yet it is not enough.
+</p>
