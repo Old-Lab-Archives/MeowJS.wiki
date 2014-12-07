@@ -81,23 +81,59 @@ JPEG2000 algorithm:
 --- Packets and layers
 <br>
 --- CodeStream
-</p><p>
+</p><br>
 5. PNG (Portable Network Graphics)<br>
-<p></p>
+<p>
+PNG is a progressive format that was originally designed
+to replace GIF. The PNG format has a set of new features that GIF lacks.
+PNG is also performed under a lossless compression that follows Deflate algorithm.
+</p><br>
 6. TIFF (Tagged Image File Format)<br>
-<p></p>
+<p>
+The TIFF was released in 1986 and It was used to hold scanned white
+and black images. It uses JPEG compression algorithm. It is a rich and flexible file format, supported by
+many programs.
+</p><br>
 7. BMP (Microsoft Windows BitMap)<br>
-<p></p>
+<p>
+Bitmap is a Windows raster format, which is used for all possible
+raster data storage. It works under RLE compression algorithm. The current
+format version is device independable and makes possible to record
+images of a different quality level.
+</p><br>
 8. GIF (Graphics Interchange Format)<br>
-<p></p>
+<p>
+GIF is used to hold and transfer images in index color mode (not
+more than 256). The format also supports a lossless LZW compression algorithm and interlaced mode (interfaced
+image load). It supports an additional channel to perform a transparency effect and to hold
+a set of images in a single file, where frame show time and animation were displayed.
+Nowadays, the format is one of the most popular graphic formats. Yet, it not
+suited to hold a photorealistic images, since it doesn't contain more than 256
+colors. It is mostly used to display animation and drawing pictures without
+blend.
+</p><br>
 9. WMP (Microsoft Windows MetaFile)<br>
-<p></p>
+<p>
+WMF files has the capability to hold vector and halftone images in working memory
+or in disks with post output display. The Windows Metafile format is a specific
+Windows format, which is supported by a lot of non — Windows applications
+for data exchange with Windows applications. WMF format is considered to be a general format for graphic applications and is supported by all platforms.
+</p><br>
 10. PCX (PC Paint Brush file format) <br>
-<p></p>
+<p>
+PCX format is one of the most usable graphic formats. It was designed
+by Zsoft for PC Paintbrush MS-DOS, which is the reason that it is also known as PC Paintbrush
+format. PCX files are used for graphic data storage and exchange in desktop publishing
+system. Unfortunately,
+its compression algorithm is not effective enough to hold images with large pixel
+intensity, though the image data is encoded with the help of one of the RLE algorithm.
+</p><br>
 11. BPG (Better Portable Graphics)<br>
 <p></p>
 <br>
 <p>
 <b>Analyzing the faced during Image Coding:</b>
 <p>
+In text compression, there were supporting existing mechanism that follows lossless compression. Other than text, it follows lossy compression for images where the colours and pixels are affected.
+<br>[[Add more]]
 </p>
