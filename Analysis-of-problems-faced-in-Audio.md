@@ -17,6 +17,17 @@ Certain principles that are followed during audio coding are:-</p>
 --- Variable bit-rate:- Peak rate vs Average rate
 <br>
 --- Speed and Complexity<br><br>
+
+<b>Understanding audio coding mechanism:</b><br><br>
+[add figure]<br><br>
+<p><b>(a) Audio Encoding Level</b><br>
+Step 1: Analysis of fliter-bank through perceptual model.<br>
+Step 2: Then, it proceeds to Quantization and coding through analysis and perception of filter-bank.<br>
+Step 3: This is followed by encoding of Bitstream.<br>
+<b>(b) Audio Decoding Level</b><br>
+Step 4: The decoding of bitstream is processed.<br>
+Step 5: This is followed by the Inverse Quantization.<br>
+Step 6: Finally, the synthesis of filter-bank.</p><br>
 <b>Analyzing the issues faced during audio coding:-</b>
 <p>
 </p>
