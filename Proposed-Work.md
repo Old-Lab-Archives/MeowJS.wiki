@@ -3,6 +3,6 @@
 <br><br>
 <b>Hidden Markov Web</b>
 <br><br>
-<b>Vector Quantization </b>
+<b><a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Vector-Quantization">Vector Quantization</a> </b>
 <br><br>
 <b>DCT</b>
