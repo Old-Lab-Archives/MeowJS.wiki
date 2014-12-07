@@ -27,7 +27,7 @@ Inspite of these measures, yet Facebook is slow in web performance.</p>
 <br>
 <b>Experimental demonstration:-</b><br><br>
 <b>Experiment 1:</b><br>
-Technology used:- Cygwin integrated with npm (requires internet)
+Technology used:- Cygwin integrated with node (requires internet)
 <br><br>
 ![](http://geekresearchlab.net/experiments/Picture5.jpg)
 <br><br>![](http://geekresearchlab.net/experiments/Picture6.jpg)
