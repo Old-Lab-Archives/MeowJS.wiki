@@ -8,7 +8,7 @@ II <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Literature-Survey">
 III System Analysis<br><i>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Problem-Statement">Problem Statement</a><br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Non-Functional-requirements">Non Functional requirements</a><br>
-· Proposed work<br>
+· <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Proposed-Work">Proposed work</a><br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Hardware-Specification">Hardware specification</a><br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Software-Specifications">Software specification</a><br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Technologies-Used">Technologies used</a><br><br></i>
