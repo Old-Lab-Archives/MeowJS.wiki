@@ -19,7 +19,8 @@ Certain principles that are followed during audio coding are:-</p>
 --- Speed and Complexity<br><br>
 
 <b>Understanding audio coding mechanism:</b><br><br>
-[add figure]<br><br>
+![](http://geekresearchlab.net/experiments/Picture11.jpg)
+<br><br>
 <p><b>(a) Audio Encoding Level</b><br>
 Step 1: Analysis of fliter-bank through perceptual model.<br>
 Step 2: Then, it proceeds to Quantization and coding through analysis and perception of filter-bank.<br>
@@ -28,7 +29,11 @@ Step 3: This is followed by encoding of Bitstream.<br>
 Step 4: The decoding of bitstream is processed.<br>
 Step 5: This is followed by the Inverse Quantization.<br>
 Step 6: Finally, the synthesis of filter-bank.</p><br>
+<p><b>Understanding audio speakers behaviour</b></p>
+<p>
+[add content]
+</p>
 <b>Analyzing the issues faced during audio coding:-</b>
 <p>
-The audio issues is analyzed during live radio and live audio webinars where we get buffering suddenly in the middle, which could be sometimes a problem from the response while the request gets the issue. There is also problems occuring during audio communication between two people, where the sampling signals gets broken at times.
+The audio issues are analyzed during live radio and live audio webinars where we get buffering suddenly in the middle, which could be sometimes a problem from the response while the request gets the issue. There are also problems occuring during audio communication between two people, where the sampling signals gets broken at times.
 </p>
