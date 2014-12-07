@@ -1,5 +1,5 @@
 <br>
-<b>Bitmasking for Web</b>
+<b><a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Bitmasking-for-Web">Bitmasking for Web</a></b>
 <br><br>
 <b>Hidden Markov Web</b>
 <br><br>
