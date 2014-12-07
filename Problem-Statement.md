@@ -21,7 +21,7 @@
 (iii) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Spectral-Redundancy">Spectral redundancy</a><br>
 (iv) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Psycho-Visual-Redundancy">Psycho visual redundancy</a><br>
 (v) <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Temporal-Redundancy">Temporal redundancy</a><br>
-<b>4. Addressing and Analyzing the performance problems faced during Online Gaming</b>
+<b>4. <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Addressing-and-Analyzing-the-performance-problems-faced-during-Online-Gaming">Addressing and Analyzing the performance problems faced during Online Gaming</a></b>
 </p></p>
 <p>
 <b>Problem Solutions:-</b>
