@@ -131,5 +131,5 @@ intensity, though the image data is encoded with the help of one of the RLE algo
 <p>
 <b>Analyzing the faced during Image Coding:</b>
 <p>
-In text compression, there were supporting existing mechanism that follows lossless compression. Other than text, the image coding follows lossy compression for images where the colours and pixels are affected. Also, there are issues seen in image unicodes.
+In text compression, there were supporting existing mechanism that follows lossless compression. Other than text, the image coding follows lossy compression for images where the colours and pixels are affected. Also, there are issues seen in image rendering and unicodes.
 </p>
