@@ -1,7 +1,7 @@
 <br>
 <b><a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Bitmasking-for-Web">Bitmasking for Web</a></b>
 <br><br>
-<b>Hidden Markov Web</b>
+<b><a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Hidden-Markov">Hidden Markov Web</a></b>
 <br><br>
 <b><a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Vector-Quantization">Vector Quantization</a> </b>
 <br><br>
