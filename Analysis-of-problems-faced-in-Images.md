@@ -128,6 +128,43 @@ system. Unfortunately,
 its compression algorithm is not effective enough to hold images with large pixel
 intensity, though the image data is encoded with the help of one of the RLE algorithm.
 </p><br>
+<p><b>Understanding Image Coding:-</b></p>
+<p>
+Starting with the image characterization mathematically :--- It’s divided into two types namely ‘deterministic image representation’ and ‘statistical image representation’. The deterministic image representation is termed as the definition of mathematical image functions that are being used including the image point properties. The statistical image representation is termed as the image specification by a set of properties. 
+</p><p>
+The image is generally represented by two spatial co-ordinates with wavelength and time. Coming to two-dimensional image systems, we will across some operators namely ‘Singularity operators’, ‘ additive linear operators’ and ‘differential operators’. 
+</p><p>
+The singularity operators are termed as the analysis of the two dimensional systems. Example:- Dirac delta function. 
+</p><p>
+The additive linear operators which comes under additive linear system is one of the two-dimensional system that obeys and follows the law of additive superposition. The additive superposition can also be extended to general mapping. The input function of two spatial co-ordinates is represented as the sum of amplitude weighted Dirac delta function by means of string integral. The impulse response mechanism is used where the linear operators will be applied only to the dependent integrand. The impulse response preferably known as point spread function when the mechanism is applied in optical systems. When the impulse response has the ability to extend the additive superposition integral, then it leads to the additive linear two-dimensional system known as space invariant. In a space invariant system, the superposition integral reduces through convolution integral. The visualizations are provided in convolution process through input functions along with impulse response. 
+</p><p>
+The differential operators comes under the spatial differentiation of image field where it is used for edge detection in images enhancing the performance through the threshold operation for finding points of amplitude change. The spatial derivatives are done both horizontally and vertically, where it flows in a vector direction through horizontal axis and the sum of these two derivatives are known as Laplacian operator. 
+</p><p>
+Coming to the two-dimensional Fourier transform, it is computed in terms of ‘separability’, ‘linearity’, ‘scaling’, ‘shift’, ‘convolution’, ‘Parseval’s theorem’, ‘Autocorrelation theorem’ and ‘spatial differentials’. 
+</p><p>
+Now comes the “representation of color spaces”… <br>
+1. Non-Standard <------> Colorimetric linear RGB == Linear and Non-linear inter-component transformation <br>
+2. Colorimetric linear<------> Colorimetric linear RGB == Linear inter-component transformation <br>
+3. Colorimetric non-linear<------> Colorimetric linear RGB == Non-Linear inter-component transformation <br>
+4. Video gamma RGB <------> Colorimetric linear RGB == Non-linear point transformation <br>
+5. Video gamma RGB <------> Video gamma lumia/chroma YCC == Linear inter-component transformation <br>
+6. Colorimetric linear RGB<------> Subtractive CMY/CMYK == Linear point transformation, Non-linear inter-component transformation <br></p>
+<p>Image sampling can be done in a grid spaced array of Dirac delta function through the spatial coordinates. The fourier transform methodology is used, where it uses convolution theorem for determining sampled image spectrum by changing the order of summation through integration and invoking the property of Dirac delta function. 
+</p><p>
+The image reconstruction systems can be done through:- <br>
+1. Cathode Ray Tube --- This is physics oriented, so let’s skip it for now. <br>
+2. Reconstruction filters <br>
+</p><p>
+How image reconstruction is done through image sampling? <br>
+After obtaining the image samples, the continuous image field can be obtained through linear spatial interpolation or filtering where the transfer function is represented by the continuous domain impulse response by interpolation filter. Through convolution of samples, the reconstructed image is being obtained with reconstruction filter impulse response. 
+</p><p>
+The Nyquist criterion is followed which helps to check whether the image is ‘over-sampled or under-sampled’.
+If the image is sampled preventing the overflow, then the approximate reconstructed image will be obtained. 
+</p><p>
+The image sampling mostly follows ‘rectangular reconstruction filter’ and ‘circular reconstruction filter’. The image is reconstructed with these filter through an infinite sum of Sin(theta) functions known as sinc functions. Also, an alternative reconstruction filter named ‘cylindrical filter’, which can be implemented with the help of a transform function. The impulse response uses the first-order Bessel function when there are more reconstruction filters or interpolation waveform, where it helps in building a perfect reconstructed image.
+</p><p>
+The spectrum of sampled noise indicates that if the noise process is under-sampled, then it’s tails will overlap into the pass-band of the reconstructed image filter leading to additional issues. The only solution to this issue is to pre-filter the noisy image before sampling, which will thereby help in reducing the noise bandwidth. 
+</p><br>
 <p>
 <b>Analyzing the faced during Image Coding:</b>
 <p>
