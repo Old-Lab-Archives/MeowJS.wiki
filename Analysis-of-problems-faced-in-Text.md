@@ -13,6 +13,6 @@ The text is a sentence consisting of set of words connected with alphabets. The 
 The text rendering follows the following strategies such as,<br>
 1. "Rasterization", where the alphabetical characters are designed as abstract drawings. <br>
 2. "Black and White Rendering", which is referred as bi-level rendering, though individual pixels may be blurred or not seen at times.<br>
-3. Grayscale rendering<br>
-4. Sub-pixel rendering
+3. Grayscale rendering, where anti-aliasing is used to improve this rendering strategy.<br>
+4. Sub-pixel rendering, where an highlighted pixel is rendered instead of a whole text pixel.
 </p>
