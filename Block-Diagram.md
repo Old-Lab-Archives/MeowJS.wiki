@@ -1,5 +1,6 @@
 <b>1. Understanding the components of a web browser:- </b><br><br>
-[add figure]<br><br>
+![](http://geekresearchlab.net/experiments/Picture9.jpg)
+<br><br>
 Components of the web browser:-<p></p>
 (a) Layout Engine
 <p>The layout engine takes the input from the browser by means of URL bar, search box, mouse clicks and key presses thereby passing them to the rendering engine.</p>
@@ -17,7 +18,8 @@ The storage includes cached files, cookies and recently browsers that have updat
 The Operating System Interface provides the interaction between web browser and operating system.</p>
 <br>
 <b>2. Understanding the mechanism of how the web pages are displayed in the web browser:-</b><br><br>
-[add figure]<br><br>
+![](http://geekresearchlab.net/experiments/Picture10.jpg)
+<br><br>
 <b>Step-by-Step Mechanism:</b><br>
 Step 1:- The web page is scripted and saved embedded with css and javascript.<br>
 While generating the web pages in web browser,<br>
