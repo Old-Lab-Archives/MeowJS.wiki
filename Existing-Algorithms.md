@@ -26,7 +26,7 @@ Markov chain is termed as the mathematical system which undergoes transitions fr
 The Markov chain is not that efficient when compared to Markov Chain Monte Carlo (MCMC) method and Hidden Markov method. Now, this needs to be improved.</p><p>
 The range encoding is termed as one of the entropy coding method where it produces a space efficient stream of bits for representing a stream of symbols and their probabilities. The range decoding reverses the encoding process. The range coding is also better than the arithmetic coding since it performs fast arithmetic coding. Range coding performs faster arithmetic coding. It renormalizes one byte at a time, rather than one bit at a time. Thus, it runs 2x faster. It uses bytes as encoding digits instead of bits.
 LZMA has issues in both statistical coding as well as dictionary coding where the performance is minimal.</p>
-[Do hints in tabulated format]<br>
+<b>(ii)Comparison Summary</b><br>
 <b>1. LZ77</b><br>
 --- Fixed Length phrases –> Lookahead Buffer and Search Buffer
 --- Limitations – Fails in string replacement.<br><br>
@@ -38,4 +38,6 @@ LZMA has issues in both statistical coding as well as dictionary coding where th
 --- Limitations – Parsing issues and Optimal predictability is low.<br><br>
 <b>4. LZMA</b><br>
 --- Parsing and Encoding of source data, finite state compression using markov chain.<br>
---- Limitations – Limited speed in compression & attains low compression than Gzip which follows DEFLATE algorithm.
+--- Limitations – Limited speed in compression & attains low compression than Gzip which follows DEFLATE algorithm.<br><br>
+<b>Analyzing the issues:-</b>
+<p> Through analyzing the issues in the exisiting algorithms, it s found that there is no best algorithm to solve any issue beyond text and images. Likewise, in LZMA, it successfully compresses text, but lacks effective compression power in the areas of images. The Deflate and LZW successfully does good compression (though it lacks at times) in the areas of text and images, but not yet beyond it. There is no effective algorithms proposed for overall text, images, audio and video.</p>
