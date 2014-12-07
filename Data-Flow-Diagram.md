@@ -1,10 +1,6 @@
 <br>
-<b>1. User accessing a web-page:</b><br><br>
-[add figure]
+<b>1. Guest User accessing a news-reading page:</b> (Eg:- The Indian Express)<br><br>
+![](http://geekresearchlab.net/experiments/Picture12.jpg)
 <br><br>
-<b>2. User uploading files to a web-page:</b><br><br>
+<b>2. Registered user accessing a social-media web-page:</b><br><br>
 [add figure]
-<br><br>
-<b>3. User downloading files from a web-page:</b><br><br>
-[add figure]
-<br>
