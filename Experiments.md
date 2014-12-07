@@ -1,6 +1,30 @@
 <br>
-<b>Case Study: Addressing and Analyzing the problems faced by websites affecting their web performance.</b><br><br>
-<br><br>
+<b>Addressing and Analyzing the problems faced by websites affecting their web performance.</b><br><br>
+<b>Case Study:- Facebook's web performance</b><br>
+Three main parts focussing web performance:-
+<p>
+1. Network Time
+Five main aspects:- Bytes of cookies, HTML, CSS, JS, images</p>
+<p>
+2. Generation Time
+a. Client sends request. The request hits the web server to get the response from the web server.
+So, the capture of time between the (i) sender and receiver (ii) receiver and sender is termed as generation time.
+b. Metrics:- Code efficiency, web server response time, caching, database, network hardware.
+c. Goal:- Reduce generation time through cleaner, faster code and improve backend architectures.</p>
+<p>
+3. Render Time
+a. Measuring the time of web browser between the client's request and response from website's web server and displaying the destined web page.
+b. Performance and behaviour of the web browser is focussed.
+c. Minimizing bytes of HTML, CSS, Javascript and Images helps in rendering time.
+d. Javascript execution.</p>
+<p>
+Additional:-
+a. Metrics:
+TTI (Time-To-Interact) measures the time taken for the newsfeed to get visible.</p>
+<p>
+The Bottom Line is:-
+Inspite of these measures, yet Facebook is slow in web performance.</p>
+<br>
 <b>Experimental demonstration:-</b><br><br>
 <b>Experiment 1:</b><br>
 Technology used:- Cygwin integrated with npm (requires internet)
