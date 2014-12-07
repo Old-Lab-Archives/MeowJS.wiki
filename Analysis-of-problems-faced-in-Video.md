@@ -30,4 +30,9 @@ Step 12: Reconstruction
 <br><br>
 <b>Analyzing the issues faced during video coding:</b>
 <p>
+The video coding mechanism is built using H.26x and MPEGx algorithms.<br>
+It undergoes spatial redundancy, which can be solved through DCT coding. It also undergoes Temporal redundancy that can be solved through DPCM coding. Then, it undergoes statistical redundancy that could be solved through entropy coding.
+</p>
+<p>
+The major issue faced in video coding is "scalability of frames", which leads to video buffering and streaming bits gets into collision.
 </p>
