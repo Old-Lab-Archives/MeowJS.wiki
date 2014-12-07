@@ -30,4 +30,5 @@ Step 5: This is followed by the Inverse Quantization.<br>
 Step 6: Finally, the synthesis of filter-bank.</p><br>
 <b>Analyzing the issues faced during audio coding:-</b>
 <p>
+The audio issues is analyzed during live radio and live audio webinars where we get buffering suddenly in the middle, which could be sometimes a problem from the response while the request gets the issue. There is also problems occuring during audio communication between two people, where the sampling signals gets broken at times.
 </p>
