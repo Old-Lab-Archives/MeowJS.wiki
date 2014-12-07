@@ -20,7 +20,7 @@ Certain principles that are followed during audio coding are:-</p>
 
 <b>Understanding audio coding mechanism:</b><br><br>
 ![](http://geekresearchlab.net/experiments/Picture11.jpg)
-<br><br>
+<br>
 <p><b>(a) Audio Encoding Level</b><br>
 Step 1: Analysis of fliter-bank through perceptual model.<br>
 Step 2: Then, it proceeds to Quantization and coding through analysis and perception of filter-bank.<br>
