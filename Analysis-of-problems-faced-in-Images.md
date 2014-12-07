@@ -128,9 +128,8 @@ system. Unfortunately,
 its compression algorithm is not effective enough to hold images with large pixel
 intensity, though the image data is encoded with the help of one of the RLE algorithm.
 </p><br>
-<br>
 <p>
 <b>Analyzing the faced during Image Coding:</b>
 <p>
-In text compression, there were supporting existing mechanism that follows lossless compression. Other than text, the image coding follows lossy compression for images where the colours and pixels are affected.
+In text compression, there were supporting existing mechanism that follows lossless compression. Other than text, the image coding follows lossy compression for images where the colours and pixels are affected. Also, there are issues seen in image unicodes.
 </p>
