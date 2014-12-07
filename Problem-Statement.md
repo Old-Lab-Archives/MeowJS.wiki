@@ -30,3 +30,10 @@ The text will be pre-rendered (especially fonts), pre-fetched, pre-filtered and 
 The images will follow pixeling where the pixels are pre-fetched, pre-filtered, reconstructed sending to destination. The text in the image will be considered as sample, since font is stuck in image which becomes an image gradually. So, text can't be specially separated from images.
 For audios, the sampling will be done where the sound will be sampled (i.e. audio sampling) and then follows same mechanism as mentioned above.</p>
 </p>
+<p>On the basis of images: Usage of 'luminance matrix' (RGB format) before encoding tracking the whole color body and during decoding, it will produce the exact colors. This may not give us 100% satisfaction, but it will produce a standard quality. Whereas, for 'chrominance matrix', it follows (Cr, Cg, Cb).
+For every sample or pixel, it is denoted by Y, Cr and Cb, where Y is the luma (or luminance or luminance matrix) value and Cr, Cb are chrominance values. While using this mechanism for transmission, then the process is termed as the chrominance subsampling.
+<br>
+So, how the process works?<br>
+The chrominance pixel is placed over the image pixel and centroid is placed in the center of the chrominance pixel. The pixel or color alignment is done in the ratio of H:V:T, where H=Chrominance resolution horizontal, V=Chrominance resolution vertical and T=Chrominance resolution total.
+Depending upon the alignment, the subsampling pattern is done where it is being arranged accordingly for chrominance-sample (occupies center) and no-chrominance-sample (or luma-sample, which occupies the rest).
+</p>
