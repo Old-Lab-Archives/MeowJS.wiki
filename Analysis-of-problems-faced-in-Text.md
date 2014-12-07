@@ -1,24 +1,18 @@
 <br>
-<b>Understanding Text behaviour</b><p>
+The text is a sentence consisting of set of words connected with alphabets. The text in web-pages are classified into:-
 1. Font-Type [bold][italics][underlined]<br>
-[add content]
-<br><br>
 2. Font-size<br>
-[add content]
-<br><br>
 3. Font-Family<br>
-[add content]
-<br><br>
 4. Font-Color<br>
-[add content]
-<br><br>
 5. Font-highlight-color<br>
-[add content]
-<br><br>
 6. Font-Animation/Graphics<br>
-[add content]
 </p>
 <br>
 <b>Analyzing issues faced in Text:-</b>
 <p>
+The text rendering follows the following strategies such as,<br>
+1. "Rasterization", where the alphabetical characters are designed as abstract drawings. <br>
+2. "Black and White Rendering", which is referred as bi-level rendering, though individual pixels may be blurred or not seen at times.<br>
+3. Grayscale rendering<br>
+4. Sub-pixel rendering
 </p>
