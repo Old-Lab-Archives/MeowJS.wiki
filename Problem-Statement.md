@@ -25,4 +25,8 @@
 </p></p>
 <p>
 <b>Problem Solutions:-</b>
+<p>
+The text will be pre-rendered (especially fonts), pre-fetched, pre-filtered and then transmitted. Generally, text doesn't consist of samples (pixels). So, no issues. But, pre-rendering will be given weightage.
+The images will follow pixeling where the pixels are pre-fetched, pre-filtered, reconstructed sending to destination. The text in the image will be considered as sample, since font is stuck in image which becomes an image gradually. So, text can't be specially separated from images.
+For audios, the sampling will be done where the sound will be sampled (i.e. audio sampling) and then follows same mechanism as mentioned above.</p>
 </p>
