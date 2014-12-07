@@ -128,8 +128,6 @@ system. Unfortunately,
 its compression algorithm is not effective enough to hold images with large pixel
 intensity, though the image data is encoded with the help of one of the RLE algorithm.
 </p><br>
-11. BPG (Better Portable Graphics)<br>
-<p></p>
 <br>
 <p>
 <b>Analyzing the faced during Image Coding:</b>
