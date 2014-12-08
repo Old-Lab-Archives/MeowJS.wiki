@@ -1,1 +1,1 @@
-[add content]
+<p>The research work in the current phase concludes from the problem issues and analysis that the web performance needs to be extended to a much improved level. The proposed algorithm, proposed architecture, modules and data flow explained the proposed mechanism that requires to be implement for giving improvement towards web pages to run successfully in any web browser. The experiments and statistical analysis helped to fetch the current results, which will be later compared with the proposed implementation results that will be done in the next phase.</p>
