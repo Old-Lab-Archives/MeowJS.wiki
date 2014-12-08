@@ -29,9 +29,27 @@ Step 3: This is followed by encoding of Bitstream.<br>
 Step 4: The decoding of bitstream is processed.<br>
 Step 5: This is followed by the Inverse Quantization.<br>
 Step 6: Finally, the synthesis of filter-bank.</p><br>
-<p><b>Understanding audio speakers behaviour</b></p>
+<p><b>Understanding audio speakers behaviour:-</b></p>
 <p>
-[add content]
+The human ears gets interpreted as sound while the air molecules gets pushed and pulled in the form of waves, which is experienced in audio speakers (or loudspeakers).</p><p>
+The audio speaker consists of the following parts starting from exterior namely,<br>
+--- Surround<br>
+--- Dust cap<br>
+--- Cone<br>
+--- Spider<br>
+--- Basket<br>
+--- Former<br>
+--- Winding<br>
+--- Voice coil<br>
+--- Terminals<br>
+--- Top plate<br>
+--- Magnets<br>
+--- Pole piece<br></p>
+<b>How audio signal flows through and out of the voice coil?</b><p>
+The signals hit through the voice coil, where a magnet is made by electric current is called as an electromagnet. Then, it gets suspended inside a ring-shaped permanent magnet.</p>
+<b>Connecting to web:</b><p>
+The audio speakers is connected through port and the device hardware is enabled.
+While uploading any audio by means of recording, then heavy audio sampling signals are passed leading to requirement of heavy network bandwidth and speed to make it work, which occurs as a challenge.
 </p>
 <b>Analyzing the issues faced during audio coding:-</b>
 <p>
