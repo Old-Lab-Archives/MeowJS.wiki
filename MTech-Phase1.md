@@ -22,5 +22,5 @@ VI Results and statistics<br><i>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Experiments">Experiments</a><br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Testing">Testing</a><br>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Conclusion">Conclusion</a></b><br><br>
-<b>References</b><br><br>
+<b><a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/References">References</a></b><br><br>
 Note:- The phase 1 *does not include* proposed system implementation and proposed system results.
