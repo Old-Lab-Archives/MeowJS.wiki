@@ -24,3 +24,6 @@ VI Results and statistics<br><i>
 · <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/Conclusion">Conclusion</a></b><br><br>
 <b><a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/References">References</a></b><br><br>
 Note:- The phase 1 *does not include* proposed system implementation and proposed system results.
+<br><br>
+For grabbing all the theory docs entirely from Project Phase 1 - <a href="http://geekresearchlab.net/mtechproject/mtech-phase1.zip">Click here to download</a> <br>
+To know more, visit <a href="http://geekresearchlab.net/mtechproject">Project site</a>.
