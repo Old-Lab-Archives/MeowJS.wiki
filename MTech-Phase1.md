@@ -38,6 +38,7 @@ To know more, visit <a href="http://geekresearchlab.net/mtechproject">Project si
 [Part 1] --- <a href="http://geekresearchlab.net/mtechproject/index.php?controller=post&action=view&id_post=25">click here</a><br>
 [Part 2] --- <a href="http://geekresearchlab.net/mtechproject/index.php?controller=post&action=view&id_post=26">click here</a><br>
 [Part 3] --- <a href="http://geekresearchlab.net/mtechproject/index.php?controller=post&action=view&id_post=28">click here</a><br>
+[Part 4] --- <a href="http://geekresearchlab.net/mtechproject/index.php?controller=post&action=view&id_post=93">click here</a><br>
 3. DCT --- <a href="http://geekresearchlab.net/mtechproject/index.php?controller=post&action=view&id_post=74">click here</a><br>
 4. Hidden Markov<br>
 [overview] --- <a href="http://geekresearchlab.net/mtechproject/index.php?controller=post&action=view&id_post=31">click here</a><br>
