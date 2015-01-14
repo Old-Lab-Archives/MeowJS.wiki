@@ -23,4 +23,4 @@ And<br>
 Starting with Memoryless Vector Quantization:- The quantization is being performed independently with the help of the most preferred algorithm "K-means clustering algorithm".
 But there is something better than this Memoryless vector quantization.
 The hidden markov comes into the game where it does provide in giving finite set of possibilities, in which the possibilities can be extended from one state to any state. This also means that it doesn't totally rely on the previous one followed in memoryless vector quantization (one-to-one transition).
-In web performance, it means:- The data that needs to be transmitted or loaded and when there is one byte is about to get a loss, the next byte should go ahead. (i.e.) Bytes are not dependent over eachother during the independent transfer.</p>
+In web performance, it means:- The data must be steadily transmitted inspite of one byte loss, then the next byte should go ahead. (i.e.) Bytes must not be dependent over eachother during the independent transfer.</p>
