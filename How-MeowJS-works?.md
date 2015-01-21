@@ -1,0 +1,1 @@
+MeowJS works on both client-side and server-side
