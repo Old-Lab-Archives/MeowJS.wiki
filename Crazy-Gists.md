@@ -8,3 +8,5 @@ Some random scribbles... :-1: <br>
 3 <a href="https://docs.google.com/presentation/d/18zlAdKAxnc51y_kj-6sWLmnjl6TLnaru_WH0LJTjP-o/present?slide=id.p19">Pre</a>
 <br><br>
 4 <a href="http://chimera.labs.oreilly.com/books/1230000000545/ch10.html">Primer</a> <br>
+<br>
+5 <a href="http://w3c.github.io/frame-timing/#introduction-1"> Framing </a>
