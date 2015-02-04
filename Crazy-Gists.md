@@ -9,4 +9,6 @@ Some random scribbles... :-1: <br>
 <br><br>
 4 <a href="http://chimera.labs.oreilly.com/books/1230000000545/ch10.html">Primer</a> <br>
 <br>
-5 <a href="http://w3c.github.io/frame-timing/#introduction-1"> Framing </a>
+5 <a href="http://w3c.github.io/frame-timing/#introduction-1"> Framing </a> <br>
+<br>
+6 <a href="http://dailyjs.com/">random blog</a><br>
