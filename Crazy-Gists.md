@@ -12,3 +12,5 @@ Some random scribbles... :-1: <br>
 5 <a href="http://w3c.github.io/frame-timing/#introduction-1"> Framing </a> <br>
 <br>
 6 <a href="http://dailyjs.com/">random blog</a><br>
+<br>
+7 <a href="http://www.w3.org/standards/techs/performance#w3c_all">W3C - WebPerf </a><br>
