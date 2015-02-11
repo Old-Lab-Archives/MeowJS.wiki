@@ -18,3 +18,7 @@ Some random scribbles... :-1: <br>
 <a href="https://www.igvita.com/archives/"> ..... </a> <br>
 <br>
 9 <a href="http://www.w3.org/TR/2015/WD-webrtc-20150210/">RTC Pizza</a> <br>
+<br>
+10 <a href="http://spectrum.ieee.org/computing/networks/osi-the-internet-that-wasnt">OSI</a>, <a href="http://www.historyofcomputercommunications.info/Book/6/6.3-CYCLADESNetworkLouisPouzin1-72.html">history</a>, <a href="http://special.lib.umn.edu/findaid/xml/cbi00123.xml">stuffs</a><br>
+<br>
+11 <a href="http://cosa.fh-luebeck.de/files/glab/stack.jpg">Rough Internet-Sensors architecture</a> <br>
