@@ -25,6 +25,8 @@ VI Results and statistics<br><i>
 <b><a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/References">References</a></b><br><br>
 Note:- The phase 1 *does not include* proposed system implementation and proposed system results.
 <br><br>
+<b>M.Tech Phase 1 cycle = June 2014 till December 2014</b>
+<br><br>
 For grabbing all the theory docs entirely from Project Phase 1 - <a href="http://geekresearchlab.net/mtechproject/mtech-phase1.zip">Click here to download</a> <br>
 To know more, visit <a href="http://geekresearchlab.net/mtechproject">Project site</a>.
 <br><br>
