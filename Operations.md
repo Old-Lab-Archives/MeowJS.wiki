@@ -30,3 +30,11 @@ Stage 4 : Testing ---
 <b>Status [T4] - </b><br>
 [T5] Must include some basic implementations along with [T4] by 15-02-2015
 <br><b> Status [T5] - </b><br>
+<br>
+Phase-2 <br>
+Review 1 -- February <br>
+Review 2 -- March <br>
+Review 3 -- April <br>
+University review -- May 1st week <br>
+<br>
+aim:- Since college project has rules, i just want to complete it as soon as possible.
