@@ -1,0 +1,32 @@
+<b>Implementations</b>:-
+<br>
+Stage 1 : Planning --- [1] [2] [3] [4]
+<br>
+Stage 2 : Workflows --- [1] [2] [3]
+<br>
+Stage 3 : Coding --- [1] [2] [3]
+<br>
+Stage 4 : Testing --- 
+<br><br>
+<b>Status: </b> <br>
+[1] - Stuck <br>
+[2] - Failed <br>
+[3] - Stuck <br>
+[4] - N/A <br>
+<br>
+[1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
+[2] => MeowJS sub-project (/MeowJS/NotAdded/video) <br>
+[3] => MeowJS other sub-projects <br>
+[4] => --- <br>
+<br>
+<b>Documentation: </b> <br>
+[T1] Must complete a draft by 14-02-2015 <br>
+<b>Status [T1] - </b><br>
+[T2] Must complete a project report (up till present stage) by 15-02-2015
+<br><b>Status [T2] - </b><br>
+[T3] Must have strong implementation workflow by 14-02-2015 <br>
+<b>Status [T3] - </b><br>
+[T4] Must finish research paper draft by 14-02-2015 <br>
+<b>Status [T4] - </b><br>
+[T5] Must include some basic implementations along with [T4] by 15-02-2015
+<br><b> Status [T5] - </b><br>
