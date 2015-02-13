@@ -31,7 +31,7 @@ Stage 4 : Testing ---
 [T5] Must include some basic implementations along with [T4] by 15-02-2015
 <br><b> Status [T5] - </b><br>
 <br>
-Phase-2 <br>
+<b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February <br>
 Review 2 -- March <br>
 Review 3 -- April <br>
