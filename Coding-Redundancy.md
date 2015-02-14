@@ -1,1 +1,1 @@
-The code redundancy is one of the major issue that can be solved by introducing range coding (encoding/decoding), which is a faster arithmetic coding mechanism.
+The code redundancy is a major issue faced in codes/scripts exhibiting complexity.
