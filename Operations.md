@@ -25,7 +25,7 @@ Stage 4 : Testing ---
 [T2] Must complete a project report (up till present stage) by 15-02-2015
 <br><b>Status [T2] - </b><br>
 [T3] Must have strong implementation workflow by 14-02-2015 <br>
-<b>Status [T3] - </b><br>
+<b>Status [T3] - completed</b><br>
 [T4] Must finish research paper draft by 14-02-2015 <br>
 <b>Status [T4] - 20% complete</b><br>
 [T5] Must include some basic implementations along with [T4] by 15-02-2015
