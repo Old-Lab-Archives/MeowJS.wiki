@@ -21,7 +21,7 @@ Stage 4 : Testing ---
 <br>
 <b>Documentation: </b> <br>
 [T1] Must complete a draft by 14-02-2015 <br>
-<b>Status [T1] - 25% complete</b><br>
+<b>Status [T1] - 30% complete</b><br>
 [T2] Must complete a project report (up till present stage) by 15-02-2015
 <br><b>Status [T2] - </b><br>
 [T3] Must have strong implementation workflow by 14-02-2015 <br>
