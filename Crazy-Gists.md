@@ -1,8 +1,8 @@
 Some random scribbles... :-1: <br>
 <br>
-1 <a href="http://pastebin.com/z3AXVFGH">client side</a><br>
+1 <a href="http://pastebin.com/z3AXVFGH">client side</a>...-<a href="https://tools.ietf.org/html/draft-ietf-rtcweb-audio-07">-</a>coughs-- <a href="http://www.ietf.org/id/draft-ietf-rtcweb-data-channel-13.txt">.</a><br>
 <br>
-2 <a href="http://chimera.labs.oreilly.com/books/1230000000545/ch18.html">WebRTC quick reference </a> and also <a href="http://www.html5rocks.com/en/tutorials/webrtc/basics/">Basics</a> <br>
+2 <a href="http://chimera.labs.oreilly.com/books/1230000000545/ch18.html">WebRTC quick reference </a> and also <a href="http://www.html5rocks.com/en/tutorials/webrtc/basics/">Basics</a><a href="http://demo.webrtcbook.com/">...</a> <br>
 <br> 3 <a href="https://docs.google.com/presentation/d/18zlAdKAxnc51y_kj-6sWLmnjl6TLnaru_WH0LJTjP-o/present?slide=id.p19">Pre</a>
 <br><br>
 4 <a href="http://chimera.labs.oreilly.com/books/1230000000545/ch10.html">Primer</a> <br>
@@ -22,4 +22,4 @@ Some random scribbles... :-1: <br>
 <br>
 11 <a href="http://cosa.fh-luebeck.de/files/glab/stack.jpg">Rough Internet-Sensors architecture</a> <br>
 <br>
-12 <a href="http://www.creativebloq.com/javascript/get-started-webrtc-1132857">Hmmm..</a> <br>
+12 Hmmm.<a href="http://www.creativebloq.com/javascript/get-started-webrtc-1132857">..</a> <br>
