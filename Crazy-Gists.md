@@ -21,3 +21,5 @@ Some random scribbles... :-1: <br>
 10 <a href="http://spectrum.ieee.org/computing/networks/osi-the-internet-that-wasnt">OSI</a>, <a href="http://www.historyofcomputercommunications.info/Book/6/6.3-CYCLADESNetworkLouisPouzin1-72.html">history</a>, <a href="http://special.lib.umn.edu/findaid/xml/cbi00123.xml">stuffs</a><br>
 <br>
 11 <a href="http://cosa.fh-luebeck.de/files/glab/stack.jpg">Rough Internet-Sensors architecture</a> <br>
+<br>
+12 <a href="http://www.creativebloq.com/javascript/get-started-webrtc-1132857">Hmmm..</a> <br>
