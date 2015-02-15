@@ -39,6 +39,7 @@ Stage 4 : Testing ---
 Review 1 -- February <br>
 Review 2 -- March <br>
 Review 3 -- April <br>
+Deadline to complete project -- April 15th <br>
 University review -- May 1st week <br>
 <br>
 aim:- Since college project has rules, i just want to complete it as soon as possible.
