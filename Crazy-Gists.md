@@ -14,7 +14,7 @@ Some random scribbles... :-1: <br>
 7 <a href="http://www.w3.org/standards/techs/performance#w3c_all">W3C - WebPerf </a><br>
 <br>
 8 <a href="http://www.w3.org/TR/SVG11/">SVG</a><br>
-<a href="https://www.igvita.com/archives/"> ..... </a> <br>
+<a href="https://www.igvita.com/archives/"> ..... </a> <a href="http://www.ietf.org/archive/id/draft-huang-ppsp-p2p-webrtc-survey-00.txt">/</a>.<a href="http://www.brynosaurus.com/pub/net/internet-drafts/draft-ford-natp2p-00.txt">.</a> <br>
 <br>
 9 <a href="http://www.w3.org/TR/2015/WD-webrtc-20150210/">RTC Pizza</a> <br>
 <br>
