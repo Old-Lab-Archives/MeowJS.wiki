@@ -22,7 +22,7 @@ Stage 4 : Testing ---
 <b>Documentation: </b> <br>
 [T1] Must complete a rough draft by 14-02-2015 <br>
 <b>Status [T1] - 40% complete (as of 14-02-2015)</b><br>
-<b>Status [T1 extended] - 50% complete</b><br>
+<b>Status [T1 extended] - 52% complete</b><br>
 [T2] Must complete a project-progress report (up till Feb 15th) by 15-02-2015
 <br><b>Status [T2] - completed (on-time... kudos!) </b><br>
 [T3] Must have strong implementation workflow by 14-02-2015 <br>
@@ -33,7 +33,7 @@ Stage 4 : Testing ---
 [T5] Must include some basic implementations along with [T4] by 17-02-2015
 <br><b>Status [T5] - </b><br>
 [T6] Write a survey paper on WebRTC (optional - not mandatory) <br>
-<b>Status [T6] - </b><br>
+<b>Status [T6] - 5%</b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February <br>
