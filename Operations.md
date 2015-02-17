@@ -35,7 +35,8 @@ Stage 4 : Testing ---
 <b>Status [T5 extended] - </b><br>
 [T6] Write a study paper on WebRTC (optional - not mandatory) <br>
 <b>Status [T6] - 100% complete</b><br>
-[T7] Write a survey paper on WebRTC (optional - not mandatory)
+[T7] Write a survey paper on WebRTC (optional - not mandatory) <br>
+<b>Status [T7] - </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February <br>
