@@ -31,7 +31,8 @@ Stage 4 : Testing ---
 <b>Status [T4] - 20% complete (as of 14-02-2015)</b><br>
 <b>Status [T4 extended] - 25% complete</b><br>
 [T5] Must include some basic implementations along with [T4] by 17-02-2015
-<br><b>Status [T5] - </b><br>
+<br><b>Status [T5] - 70% complete (as of 17-02-2015)</b> (basic implementation done, but the comparison evaluation hasn't been tried yet...and not yet added to the [T4]...)<br>
+<b>Status [T5 extended] - </b><br>
 [T6] Write a study paper on WebRTC (optional - not mandatory) <br>
 <b>Status [T6] - 100% complete</b><br>
 [T7] Write a survey paper on WebRTC (optional - not mandatory)
