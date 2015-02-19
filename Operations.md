@@ -37,8 +37,10 @@ Stage 4 : Testing ---
 <b>Status [T6] - 100% complete</b><br>
 [T7] Write a survey paper on WebRTC (optional - not mandatory) <br>
 <b>Status [T7] - </b><br>
-[T8] Add a file transfer implementation <br>
+[T8] Add a file transfer implementation by 22-02-2015 <br>
 <b>Status [T8] - </b> <br>
+[T9] Add a basic implementation (images) by 20-02-2015 <br>
+<b>Status [T9] - </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February <br>
