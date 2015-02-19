@@ -1,6 +1,6 @@
 Some random scribbles... :-1: <br>
 <br>
-1 <a href="http://pastebin.com/z3AXVFGH">client side</a>...-<a href="https://tools.ietf.org/html/draft-ietf-rtcweb-audio-07">-</a>coughs-- <a href="http://www.ietf.org/id/draft-ietf-rtcweb-data-channel-13.txt">.</a><br>
+1 <a href="http://pastebin.com/z3AXVFGH">client side</a>...-<a href="https://tools.ietf.org/html/draft-ietf-rtcweb-audio-07">-</a>||-- <a href="http://www.ietf.org/id/draft-ietf-rtcweb-data-channel-13.txt">.</a><br>
 <br>
 2 <a href="http://chimera.labs.oreilly.com/books/1230000000545/ch18.html">WebRTC quick reference </a> and also <a href="http://www.html5rocks.com/en/tutorials/webrtc/basics/">Basics</a>.<a href="http://demo.webrtcbook.com/">..</a> <br>
 <br> 3 <a href="https://docs.google.com/presentation/d/18zlAdKAxnc51y_kj-6sWLmnjl6TLnaru_WH0LJTjP-o/present?slide=id.p19">Pre</a>
@@ -29,3 +29,5 @@ Some random scribbles... :-1: <br>
 14 <a href="http://dev.w3.org/2006/webapi/FileAPI/">File API</a><br>
 <br>
 15 <a href="http://tools.ietf.org/wg/mmusic/">mmusic</a> and <a href="http://tools.ietf.org/wg/rmcat/">rmcat</a><br>
+<br>
+16 NAT - <a href="http://www.cisco.com/c/en/us/support/docs/ip/network-address-translation-nat/26704-nat-faq-00.html">FAQ</a>...<a href="http://www.cisco.com/c/en/us/support/docs/ip/network-address-translation-nat/6209-5.html">operations</a>...<a href="http://think-like-a-computer.com/2011/09/16/types-of-nat/">types</a>...<a href="http://think-like-a-computer.com/2011/09/19/symmetric-nat/">symmetric NAT</a>... src- <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Architecture/Connectivity">arch</a>...<a href="http://mozilla.github.io/webrtc-landing/">..</a><br>
