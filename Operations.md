@@ -2,7 +2,7 @@
 <br>
 Stage 1 : Planning --- [1] [2] [3] [4]
 <br>
-Stage 2 : Workflows --- [1] [2] [3]
+Stage 2 : Workflows --- [1] [2] [3] [4]
 <br>
 Stage 3 : Coding --- [1] [2] [3]
 <br>
