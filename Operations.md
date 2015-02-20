@@ -43,7 +43,7 @@ Stage 4 : Testing ---
 <b>Status [T9] - </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
-Review 1 -- February <br>
+Review 1 -- February (presented on Feb 20th before deadline) <br>
 Review 2 -- March <br>
 Review 3 -- April <br>
 Deadline to complete project -- April 15th <br>
