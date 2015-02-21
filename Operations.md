@@ -39,7 +39,7 @@ Stage 4 : Testing ---
 <b>Status [T7] - 50% complete</b><br>
 [T8] Add a file transfer implementation by 22-02-2015 <br>
 <b>Status [T8] - </b> <br>
-[T9] Add another basic implementation by 20-02-2015 <br>
+[T9] Add another basic implementation by 21-02-2015 <br>
 <b>Status [T9] - </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
