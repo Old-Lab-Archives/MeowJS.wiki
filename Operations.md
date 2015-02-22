@@ -7,6 +7,8 @@ Stage 2 : Workflows --- [1] [2] [3] [4]
 Stage 3 : Coding --- [1] [2] [3] [4]
 <br>
 Stage 4 : Testing --- [4]
+<br>
+Stage 5 : ---
 <br><br>
 <b>Status: </b> <br>
 [1] - Stuck <br>
@@ -43,7 +45,9 @@ Stage 4 : Testing --- [4]
 [T9] Add another basic implementation by 21-02-2015 <br>
 <b>Status [T9] - completed (on-time... kudos!)</b> and tested on 22-02-2015<br>
 [T10] Add any image-related implementation by 22-02-2015 <br>
-<b>Status [T10] - 25% complete</b><br>
+<b>Status [T10] - 100% complete (on-time... kudos!)</b><br>
+[T11] Finish & Re-Submit a paper work by 23-02-2015 <br>
+<b>Status [T11] - </b> <br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
