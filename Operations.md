@@ -4,22 +4,23 @@ Stage 1 : Planning --- [1] [2] [3] [4]
 <br>
 Stage 2 : Workflows --- [1] [2] [3] [4]
 <br>
-Stage 3 : Coding --- [1] [2] [3]
+Stage 3 : Coding --- [1] [2] [3] [4]
 <br>
-Stage 4 : Testing --- 
+Stage 4 : Testing --- [4]
 <br><br>
 <b>Status: </b> <br>
 [1] - Stuck <br>
 [2] - Failed <br>
 [3] - Stuck <br>
-[4] - N/A <br>
+[4] - In-development <br>
+[5] - Not yet started <br>
 <br>
 [1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
 [2] => MeowJS sub-project (/MeowJS/NotAdded/video) <br>
 [3] => MeowJS other sub-projects <br>
-[4] => --- <br>
+[4] => Meow WebRTC experiments <br>
 <br>
-<b>Documentation: </b> <br>
+<b>Kickass Tasks: </b> <br>
 [T1] Must complete a rough draft by 14-02-2015 <br>
 <b>Status [T1] - 40% complete (as of 14-02-2015)</b><br>
 <b>Status [T1 extended] - 100% complete</b><br>
@@ -40,7 +41,9 @@ Stage 4 : Testing ---
 [T8] Add a file transfer implementation by 22-02-2015 <br>
 <b>Status [T8] - </b> <br>
 [T9] Add another basic implementation by 21-02-2015 <br>
-<b>Status [T9] - </b><br>
+<b>Status [T9] - completed (on-time... kudos!)</b> and tested on 22-02-2015<br>
+[T10] Add any image-related implementation by 22-02-2015 <br>
+<b>Status [T10] - 25% complete</b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
