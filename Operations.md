@@ -40,7 +40,7 @@ Stage 5 : ---
 <b>Status [T6] - 100% complete</b><br>
 [T7] Write a study paper on WebRTC connectivity (optional - not mandatory) <br>
 <b>Status [T7] - 50% complete</b><br>
-[T8] Add a file transfer implementation by 24-02-2015 <br>
+[T8] Add a file transfer implementation by 25-02-2015 (extending for 3rd time) <br>
 <b>Status [T8] - </b> <br>
 [T9] Add another basic implementation by 21-02-2015 <br>
 <b>Status [T9] - completed (on-time... kudos!)</b> and tested on 22-02-2015<br>
@@ -48,6 +48,8 @@ Stage 5 : ---
 <b>Status [T10] - 100% complete (on-time... kudos!)</b><br>
 [T11] Finish & Re-Submit a paper work by 23-02-2015 <br>
 <b>Status [T11] - completed (on-time... kudos!)</b> <br>
+[T12] Add direct file saving implementation by 24-02-2015 <br>
+<b>Status [T12] - </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
