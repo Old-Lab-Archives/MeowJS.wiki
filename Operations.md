@@ -49,7 +49,7 @@ Stage 5 : ---
 [T11] Finish & Re-Submit a paper work by 23-02-2015 <br>
 <b>Status [T11] - completed (on-time... kudos!)</b> <br>
 [T12] Add direct file saving implementation by 24-02-2015 <br>
-<b>Status [T12] - </b><br>
+<b>Status [T12] - completed (on-time... kudos!) </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
