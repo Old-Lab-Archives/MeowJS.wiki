@@ -41,7 +41,7 @@ Stage 5 : ---
 [T7] Write a study paper on WebRTC connectivity (optional - not mandatory) <br>
 <b>Status [T7] - 50% complete</b><br>
 [T8] Add a file transfer implementation by 25-02-2015 (extending for 3rd time) <br>
-<b>Status [T8] - </b> <br>
+<b>Status [T8] - completed (on-time... kudos!)</b> <br>
 [T9] Add another basic implementation by 21-02-2015 <br>
 <b>Status [T9] - completed (on-time... kudos!)</b> and tested on 22-02-2015<br>
 [T10] Add any image-related implementation by 22-02-2015 <br>
