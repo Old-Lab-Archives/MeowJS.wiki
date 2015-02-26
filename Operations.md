@@ -1,6 +1,6 @@
 <b>From the Scratch to Completion</b>:-
 <br>
-Stage 1 : Planning --- [1] [2] [3] [4] [5]
+Stage 1 : Planning --- [1] [2] [3] [4] [5] [6]
 <br>
 Stage 2 : Workflows --- [1] [2] [3] [4] [5]
 <br>
@@ -23,15 +23,15 @@ Stage 11 : Research Publication (upto final stage) ---
 [3] - Stuck <br>
 [4] - Finished <br>
 [5] - Started <br>
-[6] - ---
+[6] - In-Planning
 <br> <br>
 [1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
 [2] => MeowJS sub-project (/MeowJS/NotAdded/video) <br>
 [3] => MeowJS other sub-projects <br>
 [4] => Meow WebRTC experiments <br>
 [5] => Intel MeshCentral experiments mixing with Meow Meow<br>
-Note: <a href="http://info.meshcentral.com/">This experiment</a> 'maybe or even may not be' published in github. This is self-practicing one, which might be used along with [6]. <br>
-[6] => MeowRTC... Not yet started <br>
+Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-practicing/self-learning, which might be (not sure) used along with [6]. <br>
+[6] => MeowRTC <br>
 <br>
 <b>Kickass Tasks: </b> <br>
 [T1] Must complete a rough draft by 14-02-2015 <br>
@@ -80,7 +80,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> 'maybe or even 
 [T21] Build a complete specialized website for MeowRTC by 15-03-2015 <br>
 <b>Status [T21] - </b><br>
 [T22] Finish MeshCentral experiments by 27-02-2015 (No extension) <br>
-<b>Status [T22] - </b><br>
+<b>Status [T22] - 1% complete</b><br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 16-03-2015 <br>
