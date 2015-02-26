@@ -24,7 +24,7 @@ Stage 11 : Research Publication (upto final stage) ---
 [4] - Finished <br>
 [5] - Started <br>
 [6] - ---
-<br>
+<br> <br>
 [1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
 [2] => MeowJS sub-project (/MeowJS/NotAdded/video) <br>
 [3] => MeowJS other sub-projects <br>
@@ -50,7 +50,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> 'maybe or even 
 [T6] Write a study paper on WebRTC (optional - not mandatory) <br>
 <b>Status [T6] - 100% complete</b><br>
 [T7] Write a study paper on WebRTC connectivity (optional - not mandatory) <br>
-<b>Status [T7] - 50% complete</b><br>
+<b>Status [T7] - 55% complete</b><br>
 [T8] Add a file transfer implementation by 25-02-2015 (extending for 3rd time) <br>
 <b>Status [T8] - completed (on-time... kudos!)</b> <br>
 [T9] Add another basic implementation by 21-02-2015 <br>
