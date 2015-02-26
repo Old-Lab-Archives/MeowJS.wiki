@@ -50,6 +50,24 @@ Stage 5 : ---
 <b>Status [T11] - completed (on-time... kudos!)</b> <br>
 [T12] Add direct file saving implementation by 24-02-2015 <br>
 <b>Status [T12] - completed (on-time... kudos!) </b><br>
+[T13] "Partially Complete" the MeowRTC by 28-02-2015 <br>
+<b>Status [T13] - </b> <br>
+[T14] Opensource the MeowRTC along with the pre-release by 01-03-2015 <br>
+<b>Status [T14] - </b> <br>
+[T15] Manage to complete MeowRTC by 03-03-2015 <br>
+<b>Status [T15] - </b> <br>
+[T16] Finish MeowRTC documentation by 06-03-2015 <br>
+<b>Status [T16] - </b> <br>
+[T17] Finish Analysis and Testing by 07-03-2015 <br>
+<b>Status [T17] - </b> <br>
+[T18] Pre-Release the another version of MeowRTC by 04-03-2015 <br>
+<b>Status [T18] - </b> <br>
+[T19] Release First version of MeowRTC by 08-03-2015 <br>
+<b>Status [T19] - </b> <br>
+[T20] Update Project Progress till March 8th by 09-03-2015 <br>
+<b>Status [T20] - </b> <br>
+[T21] Build a complete specialized website for MeowRTC by 15-03-2015 <br>
+<b>Status [T21] - </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
