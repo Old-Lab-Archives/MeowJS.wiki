@@ -1,6 +1,6 @@
-<b>Implementations</b>:-
+<b>From the Scratch to Completion</b>:-
 <br>
-Stage 1 : Planning --- [1] [2] [3] [4]
+Stage 1 : Planning --- [1] [2] [3] [4] [5]
 <br>
 Stage 2 : Workflows --- [1] [2] [3] [4]
 <br>
@@ -8,19 +8,27 @@ Stage 3 : Coding --- [1] [2] [3] [4]
 <br>
 Stage 4 : Testing --- [4]
 <br>
-Stage 5 : ---
+--- Experiments ends in stage 4 itself --- <br>
+Stage 5 : Implementation Documentation --- <br>
+Stage 6 : Performance Analysis & Results --- <br>
+Stage 7 : Version Release --- <br>
+Stage 8 : Website building --- <br>
+Stage 9 : Website Documentation --- <br>
+Stage 10 : Final Documentation --- <br>
+Stage 11 : Research Publication (upto final stage) ---
 <br><br>
 <b>Status: </b> <br>
 [1] - Stuck <br>
 [2] - Failed <br>
 [3] - Stuck <br>
-[4] - In-development <br>
-[5] - Not yet started <br>
+[4] - Finished <br>
+[5] - --- <br>
 <br>
 [1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
 [2] => MeowJS sub-project (/MeowJS/NotAdded/video) <br>
 [3] => MeowJS other sub-projects <br>
 [4] => Meow WebRTC experiments <br>
+[5] => MeowRTC... Finally! <br>
 <br>
 <b>Kickass Tasks: </b> <br>
 [T1] Must complete a rough draft by 14-02-2015 <br>
