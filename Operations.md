@@ -23,7 +23,7 @@ Stage 11 : Research Publication (upto final stage) ---
 [3] - Stuck <br>
 [4] - Finished <br>
 [5] - Started <br>
-[6] - Designing
+[6] - Started
 <br> <br>
 [1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
 [2] => MeowJS sub-project (/MeowJS/NotAdded/video) <br>
@@ -62,11 +62,11 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-pra
 [T12] Add direct file saving implementation by 24-02-2015 <br>
 <b>Status [T12] - completed (on-time... kudos!) </b><br>
 [T13] "Partially Complete" the MeowRTC by 28-02-2015 <br>
-<b>Status [T13] - 5% complete</b> <br>
+<b>Status [T13] - 20% complete</b> <br>
 [T14] Opensource the MeowRTC along with the pre-release by 01-03-2015 <br>
 <b>Status [T14] - </b> <br>
 [T15] Manage to complete MeowRTC by 03-03-2015 <br>
-<b>Status [T15] - </b> <br>
+<b>Status [T15] - 1% complete</b> <br>
 [T16] Finish MeowRTC documentation by 06-03-2015 <br>
 <b>Status [T16] - </b> <br>
 [T17] Finish Analysis and Testing by 07-03-2015 <br>
