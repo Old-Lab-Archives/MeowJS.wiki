@@ -79,8 +79,8 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T20] - </b> <br>
 [T21] Build a complete specialized website for MeowRTC by 15-03-2015 <br>
 <b>Status [T21] - </b><br>
-[T22] Finish MeshCentral experiments by 27-02-2015 (No extension) <br>
-<b>Status [T22] - completed (on-time... kudos!) </b><br>
+[T22] Finish MeshCentral self-learning by 27-02-2015 (No extension) <br>
+<b>Status [T22] - 100% complete (on-time... kudos!) </b><br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 16-03-2015 <br>
