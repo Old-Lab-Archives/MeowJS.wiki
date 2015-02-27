@@ -4,7 +4,7 @@ Stage 1 : Planning --- [1] [2] [3] [4] [5] [6]
 <br>
 Stage 2 : Workflows --- [1] [2] [3] [4] [5] [6]
 <br>
-Stage 3 : Coding --- [1] [2] [3] [4]
+Stage 3 : Coding --- [1] [2] [3] [4] [6]
 <br>
 Stage 4 : Testing --- [4]
 <br>
@@ -62,7 +62,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-pra
 [T12] Add direct file saving implementation by 24-02-2015 <br>
 <b>Status [T12] - completed (on-time... kudos!) </b><br>
 [T13] "Partially Complete" the MeowRTC by 28-02-2015 <br>
-<b>Status [T13] - 20% complete</b> <br>
+<b>Status [T13] - 30% complete</b> <br>
 [T14] Opensource the MeowRTC along with the pre-release by 01-03-2015 <br>
 <b>Status [T14] - </b> <br>
 [T15] Manage to complete MeowRTC by 03-03-2015 <br>
@@ -80,7 +80,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-pra
 [T21] Build a complete specialized website for MeowRTC by 15-03-2015 <br>
 <b>Status [T21] - </b><br>
 [T22] Finish MeshCentral experiments by 27-02-2015 (No extension) <br>
-<b>Status [T22] - 5% complete</b><br>
+<b>Status [T22] - 25% complete</b><br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 16-03-2015 <br>
