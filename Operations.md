@@ -62,7 +62,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T12] Add direct file saving implementation by 24-02-2015 <br>
 <b>Status [T12] - completed (on-time... kudos!) </b><br>
 [T13] "Partially Complete" the MeowRTC by 28-02-2015 <br>
-<b>Status [T13] - 75% complete</b> <br>
+<b>Status [T13] - partially completed (on-time... kudos!)</b> <br>
 [T14] Opensource the MeowRTC along with the pre-release by 01-03-2015 <br>
 <b>Status [T14] - </b> <br>
 [T15] Manage to complete MeowRTC by 03-03-2015 <br>
