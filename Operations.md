@@ -66,7 +66,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T14] Opensource the MeowRTC along with the pre-release by 01-03-2015 <br>
 <b>Status [T14] - </b> <br>
 [T15] Manage to complete MeowRTC by 03-03-2015 <br>
-<b>Status [T15] - 50% complete</b> <br>
+<b>Status [T15] - 55% complete</b> <br>
 [T16] Finish MeowRTC documentation by 06-03-2015 <br>
 <b>Status [T16] - </b> <br>
 [T17] Finish Analysis and Testing by 07-03-2015 <br>
