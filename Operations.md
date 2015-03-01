@@ -81,12 +81,16 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T21] - </b><br>
 [T22] Finish MeshCentral self-learning by 27-02-2015 (No extension) <br>
 <b>Status [T22] - 100% complete (on-time... kudos!) </b><br>
+[T23] Build (or Draw) MeowRTC architecture by 01-03-2015 <br>
+<b>Status [T23] - </b><br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 16-03-2015 <br>
 <b>Status [S1] - </b><br>
 [S2] Drink-up all WebRTC practical syntaxes by 17-03-2015 <br>
 <b>Status [S2] - </b><br>
+[S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
+<b>Status [S3] - </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
