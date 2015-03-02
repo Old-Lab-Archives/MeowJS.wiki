@@ -90,7 +90,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [S2] Drink-up all WebRTC practical syntaxes by 17-03-2015 <br>
 <b>Status [S2] - </b><br>
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
-<b>Status [S3] - 10% complete</b><br>
+<b>Status [S3] - 50% complete</b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
