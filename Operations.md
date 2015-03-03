@@ -1,10 +1,10 @@
 <b>From the Scratch to Completion</b>:-
 <br>
-Stage 1 : Planning --- [1] [2] [3] [4] [5] [6]
+Stage 1 : Planning --- [1] [2] [3] [4] [5] [6] [7]
 <br>
-Stage 2 : Workflows --- [1] [2] [3] [4] [5] [6]
+Stage 2 : Workflows --- [1] [2] [3] [4] [5] [6] [7]
 <br>
-Stage 3 : Coding --- [1] [2] [3] [4] [6]
+Stage 3 : Coding --- [1] [2] [3] [4] [6] [7]
 <br>
 Stage 4 : Testing --- [4]
 <br>
@@ -23,7 +23,8 @@ Stage 11 : Research Publication (upto final stage) ---
 [3] - Stuck <br>
 [4] - Finished <br>
 [5] - Ended (in tears...) <br>
-[6] - Started
+[6] - Started <br>
+[7] - Completed
 <br> <br>
 [1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
 [2] => MeowJS sub-project (/MeowJS/NotAdded/video) <br>
@@ -31,7 +32,8 @@ Stage 11 : Research Publication (upto final stage) ---
 [4] => Meow WebRTC experiments <br>
 [5] => Intel MeshCentral experiments mixing with Meow Meow<br>
 Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-learning, which might be (not sure) used along with [6]. <br>
-[6] => MeowRTC <br>
+[6] => MeowRTC (In-Depth and beyond) <br>
+[7] => MeowRTC (College Level)
 <br>
 <b>Kickass Tasks: </b> <br>
 [T1] Must complete a rough draft by 14-02-2015 <br>
@@ -90,7 +92,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [S2] Drink-up all WebRTC practical syntaxes by 17-03-2015 <br>
 <b>Status [S2] - </b><br>
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
-<b>Status [S3] - 50% complete</b><br>
+<b>Status [S3] - 100% complete</b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
