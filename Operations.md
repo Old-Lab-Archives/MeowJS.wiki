@@ -11,7 +11,7 @@ Stage 4 : Testing --- [4]
 --- Experiments ends in stage 4 itself --- <br>
 Stage 5 : Implementation Documentation --- <br>
 Stage 6 : Performance Analysis & Results --- <br>
-Stage 7 : Version Release --- <br>
+Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2] <br>
 Stage 8 : Website building --- <br>
 Stage 9 : Website Documentation --- <br>
 Stage 10 : Final Documentation --- <br>
@@ -23,7 +23,7 @@ Stage 11 : Research Publication (upto final stage) ---
 [3] - Stuck <br>
 [4] - Finished <br>
 [5] - Ended (in tears...) <br>
-[6] - Started <br>
+[6] - In-development <br>
 [7] - Completed
 <br> <br>
 [1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
@@ -68,13 +68,13 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T14] Opensource the MeowRTC along with the pre-release by 01-03-2015 <br>
 <b>Status [T14] - completed (on-time... kudos!) </b> <br>
 [T15] Manage to complete MeowRTC by 03-03-2015 <br>
-<b>Status [T15] - 60% complete</b> <br>
+<b>Status [T15] - 100% completed (on 04-03-2015)</b> <br>
 [T16] Finish MeowRTC documentation by 06-03-2015 <br>
 <b>Status [T16] - </b> <br>
 [T17] Finish Analysis and Testing by 07-03-2015 <br>
 <b>Status [T17] - </b> <br>
 [T18] Pre-Release the another version of MeowRTC by 04-03-2015 <br>
-<b>Status [T18] - </b> <br>
+<b>Status [T18] - completed (on-time... kudos!)</b> <br>
 [T19] Release First version of MeowRTC by 08-03-2015 <br>
 <b>Status [T19] - </b> <br>
 [T20] Update Project Progress till March 8th by 09-03-2015 <br>
