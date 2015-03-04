@@ -75,7 +75,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T17] - </b> <br>
 [T18] Pre-Release the another version of MeowRTC by 04-03-2015 <br>
 <b>Status [T18] - completed (on-time... kudos!)</b> <br>
-[T19] Release First version of MeowRTC by 08-03-2015 <br>
+[T19] Pre-Release newer version of MeowRTC by 08-03-2015 <br>
 <b>Status [T19] - </b> <br>
 [T20] Update Project Progress till March 8th by 09-03-2015 <br>
 <b>Status [T20] - </b> <br>
