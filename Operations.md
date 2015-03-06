@@ -6,12 +6,12 @@ Stage 2 : Workflows --- [1] [2] [3] [4] [5] [6] [7]
 <br>
 Stage 3 : Coding --- [1] [2] [3] [4] [6] [7]
 <br>
-Stage 4 : Testing --- [4]
+Stage 4 : Testing --- [4] [5]
 <br>
 --- Experiments ends in stage 4 itself --- <br>
 Stage 5 : <br>
-(a) Implementation --- <br>
-(b) Documentation --- <br>
+(a) Implementation --- [7] <br>
+(b) Documentation --- [7] <br>
 Stage 6 : Performance Analysis & Results --- <br>
 Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2] <br>
 Stage 8 : Website building --- <br>
@@ -24,7 +24,7 @@ Stage 11 : Research Publication (upto final stage) ---
 [2] - Failed <br>
 [3] - Stuck <br>
 [4] - Finished <br>
-[5] - Ended (in tears...) <br>
+[5] - Stuck <br>
 [6] - In-development <br>
 [7] - Completed
 <br> <br>
@@ -74,11 +74,11 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T16] Finish MeowRTC documentation by 06-03-2015 <br>
 <b>Status [T16] - 5% complete</b> <br>
 [T17] Finish Analysis and Testing by 07-03-2015 <br>
-<b>Status [T17] - </b> <br>
+<b>Status [T17] - 5% complete</b> <br>
 [T18] Pre-Release the another version of MeowRTC by 04-03-2015 <br>
 <b>Status [T18] - completed (on-time... kudos!)</b> <br>
 [T19] Pre-Release newer version of MeowRTC by 08-03-2015 <br>
-<b>Status [T19] - </b> <br>
+<b>Status [T19] - 10% complete</b> <br>
 [T20] Update Project Progress till March 8th by 09-03-2015 <br>
 <b>Status [T20] - </b> <br>
 [T21] Build a complete specialized website for MeowRTC by 15-03-2015 <br>
@@ -90,7 +90,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 16-03-2015 <br>
-<b>Status [S1] - </b><br>
+<b>Status [S1] - 5% complete</b><br>
 [S2] Drink-up all WebRTC practical syntaxes by 17-03-2015 <br>
 <b>Status [S2] - </b><br>
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
