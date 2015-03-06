@@ -9,7 +9,9 @@ Stage 3 : Coding --- [1] [2] [3] [4] [6] [7]
 Stage 4 : Testing --- [4]
 <br>
 --- Experiments ends in stage 4 itself --- <br>
-Stage 5 : Implementation Documentation --- <br>
+Stage 5 : <br>
+(a) Implementation --- <br>
+(b) Documentation --- <br>
 Stage 6 : Performance Analysis & Results --- <br>
 Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2] <br>
 Stage 8 : Website building --- <br>
@@ -70,7 +72,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T15] Manage to complete MeowRTC by 03-03-2015 <br>
 <b>Status [T15] - 100% completed (on 04-03-2015)</b> <br>
 [T16] Finish MeowRTC documentation by 06-03-2015 <br>
-<b>Status [T16] - </b> <br>
+<b>Status [T16] - 5% complete</b> <br>
 [T17] Finish Analysis and Testing by 07-03-2015 <br>
 <b>Status [T17] - </b> <br>
 [T18] Pre-Release the another version of MeowRTC by 04-03-2015 <br>
