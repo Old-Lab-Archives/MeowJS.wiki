@@ -12,7 +12,7 @@ Stage 4 : Testing --- [4] [5]
 Stage 5 : <br>
 (a) Implementation --- [7] <br>
 (b) Documentation --- [7] <br>
-Stage 6 : Performance Analysis & Results --- <br>
+Stage 6 : Performance Analysis & Results --- [7] <br>
 Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2] <br>
 Stage 8 : Website building --- <br>
 Stage 9 : Website Documentation --- <br>
@@ -72,9 +72,9 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T15] Manage to complete MeowRTC by 03-03-2015 <br>
 <b>Status [T15] - 100% completed (on 04-03-2015)</b> <br>
 [T16] Finish MeowRTC documentation by 06-03-2015 <br>
-<b>Status [T16] - 5% complete</b> <br>
+<b>Status [T16] - 10% complete</b> <br>
 [T17] Finish Analysis and Testing by 07-03-2015 <br>
-<b>Status [T17] - 30% complete</b> <br>
+<b>Status [T17] - 35% complete</b> <br>
 [T18] Pre-Release the another version of MeowRTC by 04-03-2015 <br>
 <b>Status [T18] - completed (on-time... kudos!)</b> <br>
 [T19] Pre-Release newer version of MeowRTC by 08-03-2015 <br>
@@ -87,6 +87,8 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T22] - 100% complete (on-time... kudos!) </b><br>
 [T23] Build (or Draw) MeowRTC architecture by 01-03-2015 <br>
 <b>Status [T23] - completed (on-time... kudos!) </b><br>
+[T24] Upload the raw data to BigQuery by 10-03-2015 <br>
+<b>Status [T24] - </b><br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 16-03-2015 <br>
