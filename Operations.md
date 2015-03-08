@@ -13,7 +13,7 @@ Stage 5 : <br>
 (a) Implementation --- [7] <br>
 (b) Documentation --- [7] <br>
 Stage 6 : Performance Analysis & Results --- [7] <br>
-Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2] <br>
+Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2], [Pre v0.0.3] <br>
 Stage 8 : Website building --- <br>
 Stage 9 : Website Documentation --- <br>
 Stage 10 : Final Documentation --- <br>
@@ -78,9 +78,9 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T18] Pre-Release the another version of MeowRTC by 04-03-2015 <br>
 <b>Status [T18] - completed (on-time... kudos!)</b> <br>
 [T19] Pre-Release newer version of MeowRTC by 08-03-2015 <br>
-<b>Status [T19] - 20% complete</b> <br>
+<b>Status [T19] - 100% complete (on-time... kudos!) </b> <br>
 [T20] Update Project Progress till March 8th by 09-03-2015 <br>
-<b>Status [T20] - </b> <br>
+<b>Status [T20] - completed (on-time... kudos!) </b> <br>
 [T21] Build a complete specialized website for MeowRTC by 15-03-2015 <br>
 <b>Status [T21] - </b><br>
 [T22] Finish MeshCentral self-learning by 27-02-2015 (No extension) <br>
@@ -105,4 +105,4 @@ Review 3 -- April <br>
 Deadline to complete project -- April 15th <br>
 University review -- May 1st week <br>
 <br>
-aim:- Since college project has rules, i just want to complete it as soon as possible.
+aim:- Since college project has rules, i just want to complete this college as soon as possible. And so i can go ahead with crazy dev stuffs.
