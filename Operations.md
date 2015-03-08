@@ -6,7 +6,7 @@ Stage 2 : Workflows --- [1] [2] [3] [4] [5] [6] [7]
 <br>
 Stage 3 : Coding --- [1] [2] [3] [4] [6] [7]
 <br>
-Stage 4 : Testing --- [4] [5]
+Stage 4 : Testing --- [4] [5] [7]
 <br>
 --- Experiments ends in stage 4 itself --- <br>
 Stage 5 : <br>
