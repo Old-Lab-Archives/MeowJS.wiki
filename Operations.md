@@ -88,7 +88,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T23] Build (or Draw) MeowRTC architecture by 01-03-2015 <br>
 <b>Status [T23] - completed (on-time... kudos!) </b><br>
 [T24] Upload the raw data to BigQuery by 10-03-2015 <br>
-<b>Status [T24] - </b><br>
+<b>Status [T24] - cancelled</b> -- [debit card not getting authorized... so, not able to create datasets]<br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 16-03-2015 <br>
