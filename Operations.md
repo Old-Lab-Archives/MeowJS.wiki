@@ -89,11 +89,23 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T23] - completed (on-time... kudos!) </b><br>
 [T24] Upload the raw data to BigQuery by 10-03-2015 <br>
 <b>Status [T24] - cancelled</b> -- [debit card not getting authorized... so, not able to create datasets]<br>
+[T25] Finish data-transfer-rate calculation and do comparison displaying in charts (by 10-03-2015) <br>
+<b>Status [T25] - </b><br>
+[T26] Finish one main task.. it can be anything. (by 11-03-2015) <br>
+<b>Status [T26] - </b><br>
+[T27] Finish all pending incomplete self-study docs. (by 12-03-2015) <br>
+<b>Status [T27] - </b><br>
+[T28] Pre-release newer version by 13-03-2015 <br>
+<b>Status [T28] - </b><br>
+[T29] Finish a paper draft work by 17-03-2015 <br>
+<b>Status [T29] - </b><br>
+[T30] Pre-release a newer version by 18-03-2015 <br>
+<b>Status [T30] - </b> <br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
-[S1] Eat-up all WebRTC concepts, specs & everything by 16-03-2015 <br>
+[S1] Eat-up all WebRTC concepts, specs & everything by 19-03-2015 <br>
 <b>Status [S1] - 5% complete</b><br>
-[S2] Drink-up all WebRTC practical syntaxes by 17-03-2015 <br>
+[S2] Drink-up all WebRTC practical syntaxes by 20-03-2015 <br>
 <b>Status [S2] - </b><br>
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
 <b>Status [S3] - 100% complete</b><br>
