@@ -89,7 +89,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T23] - completed (on-time... kudos!) </b><br>
 [T24] Upload the raw data to BigQuery by 10-03-2015 <br>
 <b>Status [T24] - cancelled</b> -- [debit card not getting authorized... so, not able to create datasets]<br>
-[T25] Finish data-transfer-rate calculation and do comparison displaying in charts (by 10-03-2015) <br>
+[T25] Finish data-transfer-rate calc & do comparison display in charts (by 10-03-2015) <br>
 <b>Status [T25] - </b><br>
 [T26] Finish one main task.. it can be anything. (by 11-03-2015) <br>
 <b>Status [T26] - </b><br>
