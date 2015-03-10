@@ -112,7 +112,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
-Review 2 -- March <br>
+Review 2 -- March (presented on Mar 10th before deadline) [<b><a href="https://docs.google.com/presentation/d/1vJ7xRWD0Ol6ebh6Vsb5fFtXYhDxOVPqBjHjw7pizFMw/edit?usp=sharing">View Slides</a></b>]<br>
 Review 3 -- April <br>
 Deadline to complete project -- April 15th <br>
 University review -- May 1st week <br>
