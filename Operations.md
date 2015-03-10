@@ -90,7 +90,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T24] Upload the raw data to BigQuery by 10-03-2015 <br>
 <b>Status [T24] - cancelled</b> -- [debit card not getting authorized... so, not able to create datasets]<br>
 [T25] Finish data-transfer-rate calc & do comparison display in charts (by 10-03-2015) <br>
-<b>Status [T25] - </b><br>
+<b>Status [T25] - 25% complete</b><br>
 [T26] Finish one main task.. it can be anything. (by 11-03-2015) <br>
 <b>Status [T26] - </b><br>
 [T27] Finish all pending incomplete self-study docs. (by 12-03-2015) <br>
@@ -104,9 +104,9 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 19-03-2015 <br>
-<b>Status [S1] - 5% complete</b><br>
+<b>Status [S1] - 10% complete</b><br>
 [S2] Drink-up all WebRTC practical syntaxes by 20-03-2015 <br>
-<b>Status [S2] - </b><br>
+<b>Status [S2] - 1% complete</b><br>
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
 <b>Status [S3] - 100% complete</b><br>
 <br>
