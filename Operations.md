@@ -52,9 +52,9 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <br><b>Status [T5] - 70% complete (as of 17-02-2015)</b> (basic implementation done, but the comparison evaluation hasn't been tried yet...and not yet added to the [T4]...)<br>
 <b>Status [T5 extended] - 100% complete</b><br>
 [T6] Write a study paper on WebRTC (optional - not mandatory) <br>
-<b>Status [T6] - 100% complete</b><br>
+<b>Status [T6] - 100% complete [<a href="https://docs.google.com/document/d/1cKvDxbEpf-Ud4_nlrxhsHx0VAI-Dfg2cagT_HkwzbGA/edit?usp=sharing">Click here to View</a>]</b><br>
 [T7] Write a study paper on WebRTC connectivity (optional - not mandatory) <br>
-<b>Status [T7] - 75% complete</b><br>
+<b>Status [T7] - 100% complete [<a href="https://docs.google.com/document/d/1G5e_28NfOdsQ4TRyqeteMn8wc_gRzH_DdVyuXPyx7Xc/edit?usp=sharing">Clik here to View</a>]</b><br>
 [T8] Add a file transfer implementation by 25-02-2015 (extending for 3rd time) <br>
 <b>Status [T8] - completed (on-time... kudos!)</b> <br>
 [T9] Add another basic implementation by 21-02-2015 <br>
