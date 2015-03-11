@@ -90,9 +90,9 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T24] Upload the raw data to BigQuery by 10-03-2015 <br>
 <b>Status [T24] - cancelled</b> -- [debit card not getting authorized... so, not able to create datasets]<br>
 [T25] Finish data-transfer-rate calc & do comparison display in charts (by 10-03-2015) <br>
-<b>Status [T25] - 25% complete</b><br>
+<b>Status [T25] - 40% complete</b><br>
 [T26] Finish one main task.. it can be anything. (by 11-03-2015) <br>
-<b>Status [T26] - </b><br>
+<b>Status [T26] - completed (on-time... kudos!) </b><br>
 [T27] Finish all pending incomplete self-study docs. (by 12-03-2015) <br>
 <b>Status [T27] - </b><br>
 [T28] Pre-release newer version by 13-03-2015 <br>
