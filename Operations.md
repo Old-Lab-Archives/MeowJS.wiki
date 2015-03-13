@@ -13,7 +13,7 @@ Stage 5 : <br>
 (a) Implementation --- [7] <br>
 (b) Documentation --- [7] <br>
 Stage 6 : Performance Analysis & Results --- [7] <br>
-Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2], [Pre v0.0.3] <br>
+Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2], [Pre v0.0.3], [Pre v0.0.4] <br>
 Stage 8 : Website building --- <br>
 Stage 9 : Website Documentation --- <br>
 Stage 10 : Final Documentation --- <br>
@@ -90,13 +90,13 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T24] Upload the raw data to BigQuery by 10-03-2015 <br>
 <b>Status [T24] - cancelled</b> -- [debit card not getting authorized... so, not able to create datasets]<br>
 [T25] Finish data-transfer-rate calc & do comparison display in charts (by 10-03-2015) <br>
-<b>Status [T25] - 45% complete</b><br>
+<b>Status [T25] - 65% complete</b><br>
 [T26] Finish one main task.. it can be anything. (by 11-03-2015) <br>
 <b>Status [T26] - completed (on-time... kudos!) </b><br>
-[T27] Finish all pending incomplete self-study docs. (by 12-03-2015) <br>
-<b>Status [T27] - 30% complete</b><br>
+[T27] Finish all pending incomplete self-study docs (only current). (by 12-03-2015) <br>
+<b>Status [T27] - 100% complete (on 13-03-2015)</b><br>
 [T28] Pre-release newer version by 13-03-2015 <br>
-<b>Status [T28] - </b><br>
+<b>Status [T28] - completed (on-time... kudos!) </b><br>
 [T29] Finish a paper draft work by 17-03-2015 <br>
 <b>Status [T29] - </b><br>
 [T30] Pre-release a newer version by 18-03-2015 <br>
