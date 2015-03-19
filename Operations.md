@@ -10,13 +10,13 @@ Stage 4 : Testing --- [4] [5] [7]
 <br>
 --- Experiments ends in stage 4 itself --- <br>
 Stage 5 : <br>
-(a) Implementation --- [7] <br>
+(a) Implementation --- [7] [6] <br>
 (b) Documentation --- [7] <br>
 Stage 6 : Performance Analysis & Results --- [7] <br>
 Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2], [Pre v0.0.3], [Pre v0.0.4] <br>
-Stage 8 : Website building --- [7] <br>
+Stage 8 : Website building --- [7] [6] <br>
 Stage 9 : Website Documentation --- <br>
-Stage 10 : Final Documentation --- <br>
+Stage 10 : Final Documentation --- [7] <br>
 Stage 11 : Research Publication (upto final stage) ---
 <br><br>
 <b>Status: </b> <br>
@@ -47,7 +47,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T3] - completed (on-time... kudos!)</b><br>
 [T4] Must finish research paper draft by 14-02-2015 <br>
 <b>Status [T4] - 20% complete (as of 14-02-2015)</b><br>
-<b>Status [T4 extended] - 50% complete</b><br>
+<b>Status [T4 extended] - completed (on 05-03-2015) </b><br>
 [T5] Must include some basic implementations along with [T4] by 17-02-2015
 <br><b>Status [T5] - 70% complete (as of 17-02-2015)</b> (basic implementation done, but the comparison evaluation hasn't been tried yet...and not yet added to the [T4]...)<br>
 <b>Status [T5 extended] - 100% complete</b><br>
@@ -98,15 +98,15 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T28] Pre-release newer version by 13-03-2015 <br>
 <b>Status [T28] - completed (on-time... kudos!) </b><br>
 [T29] Finish a paper draft work by 17-03-2015 <br>
-<b>Status [T29] - </b><br>
+<b>Status [T29] - 50% complete </b><br>
 [T30] Pre-release a newer version by 18-03-2015 <br>
-<b>Status [T30] - </b> <br>
+<b>Status [T30] - delayed (due to laptop repair) </b> <br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 19-03-2015 <br>
-<b>Status [S1] - 10% complete</b><br>
+<b>Status [S1] - 15% complete</b><br>
 [S2] Drink-up all WebRTC practical syntaxes by 20-03-2015 <br>
-<b>Status [S2] - 1% complete</b><br>
+<b>Status [S2] - 5% complete</b><br>
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
 <b>Status [S3] - 100% complete</b><br>
 <br>
