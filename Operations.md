@@ -81,7 +81,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T19] - 100% complete (on-time... kudos!) </b> <br>
 [T20] Update Project Progress till March 8th by 09-03-2015 <br>
 <b>Status [T20] - completed (on-time... kudos!) </b> <br>
-[T21] Build a complete specialized website for MeowRTC by 15-03-2015 (extended to 24-03-2015) <br>
+[T21] Build a complete specialized website for MeowRTC by 15-03-2015 <br> (extended to 25-03-2015) <br>
 <b>Status [T21] - </b><br>
 [T22] Finish MeshCentral self-learning by 27-02-2015 (No extension) <br>
 <b>Status [T22] - 100% complete (on-time... kudos!) </b><br>
@@ -97,16 +97,17 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T27] - 100% complete (on 13-03-2015)</b><br>
 [T28] Pre-release newer version by 13-03-2015 <br>
 <b>Status [T28] - completed (on-time... kudos!) </b><br>
-[T29] Finish a paper draft work by 17-03-2015 <br>
+[T29] Finish a paper draft work by 17-03-2015 <br> (extended to 24-03-2015) <br>
 <b>Status [T29] - 50% complete </b><br>
-[T30] Pre-release a newer version by 18-03-2015 (extended to 25-03-2015) <br>
+<b>Status [T29 extended] - </b><br>
+[T30] Pre-release a newer version by 18-03-2015 <br> (extended to 26-03-2015) <br>
 <b>Status [T30] - delayed (due to laptop repair) </b> <br>
 <b>Status [T30 extended] - </b><br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
-[S1] Eat-up all WebRTC concepts, specs & everything by 19-03-2015 (extended to 26-03-2015) <br>
+[S1] Eat-up all WebRTC concepts, specs & everything by 19-03-2015 <br> (extended to 27-03-2015) <br>
 <b>Status [S1] - 15% complete</b><br>
-[S2] Drink-up all WebRTC practical syntaxes by 20-03-2015 (extended to 27-03-2015) <br>
+[S2] Drink-up all WebRTC practical syntaxes by 20-03-2015 (extended to 28-03-2015) <br>
 <b>Status [S2] - 5% complete</b><br>
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
 <b>Status [S3] - 100% complete</b><br>
