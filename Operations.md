@@ -83,7 +83,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T20] Update Project Progress till March 8th by 09-03-2015 <br>
 <b>Status [T20] - completed (on-time... kudos!) </b> <br>
 [T21] Build a complete specialized website for MeowRTC by 15-03-2015 <br> (extended to 25-03-2015) <br>
-<b>Status [T21] - </b><br>
+<b>Status [T21] - 50% complete</b><br>
 [T22] Finish MeshCentral self-learning by 27-02-2015 (No extension) <br>
 <b>Status [T22] - 100% complete (on-time... kudos!) </b><br>
 [T23] Build (or Draw) MeowRTC architecture by 01-03-2015 <br>
