@@ -98,8 +98,8 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T28] Pre-release newer version by 13-03-2015 <br>
 <b>Status [T28] - completed (on-time... kudos!) </b><br>
 [T29] Finish a paper draft work by 17-03-2015 <br> (extended to 24-03-2015) <br>
-<b>Status [T29] - 75% complete </b><br>
-<b>Status [T29 extended] - </b><br>
+<b>Status [T29] - 50% complete </b><br>
+<b>Status [T29 extended] - 75% complete </b><br>
 [T30] Pre-release a newer version by 18-03-2015 <br> (extended to 26-03-2015) <br>
 <b>Status [T30] - delayed (due to laptop repair) </b> <br>
 <b>Status [T30 extended] - </b><br>
