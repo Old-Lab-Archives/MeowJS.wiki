@@ -14,7 +14,7 @@ Stage 5 : <br>
 (b) Documentation --- [7] <br>
 Stage 6 : Performance Analysis & Results --- [7] <br>
 Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2], [Pre v0.0.3], [Pre v0.0.4] <br>
-Stage 8 : Website building --- [7] [6] <br>
+Stage 8 : Website building --- [6] <br>
 Stage 9 : Website Documentation --- <br>
 Stage 10 : Final Documentation --- [7] <br>
 Stage 11 : Research Publication (upto final stage) ---
@@ -28,6 +28,7 @@ Stage 11 : Research Publication (upto final stage) ---
 [6] - In-development <br>
 [7] - Completed
 <br> <br>
+Expansions: <br>
 [1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
 [2] => MeowJS sub-project (/MeowJS/NotAdded/video) <br>
 [3] => MeowJS other sub-projects <br>
@@ -35,7 +36,7 @@ Stage 11 : Research Publication (upto final stage) ---
 [5] => Intel MeshCentral experiments mixing with Meow Meow<br>
 Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-learning, which might be (not sure) used along with [6]. <br>
 [6] => MeowRTC (In-Depth and beyond) <br>
-[7] => MeowRTC (College Level) <br>
+[7] => MeowRTC (College Level - limited) <br>
 <br>
 <b>Kickass Tasks: </b> <br>
 [T1] Must complete a rough draft by 14-02-2015 <br>
