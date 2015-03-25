@@ -35,8 +35,8 @@ Expansions: <br>
 [4] => Meow WebRTC experiments <br>
 [5] => Intel MeshCentral experiments mixing with Meow Meow<br>
 Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-learning, which might be (not sure) used along with [6]. <br>
-[6] => MeowRTC (In-Depth and beyond) <br>
-[7] => MeowRTC (College Level - limited) <br>
+[6] => MeowRTC [ashuMeow/MeowRTC] (In-Depth and beyond) <br>
+[7] => MeowRTC [ashuMeow/MeowRTC] (College Level - limited) <br>
 <br>
 <b>Kickass Tasks: </b> <br>
 [T1] Must complete a rough draft by 14-02-2015 <br>
@@ -83,7 +83,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [T20] Update Project Progress till March 8th by 09-03-2015 <br>
 <b>Status [T20] - completed (on-time... kudos!) </b> <br>
 [T21] Build a complete specialized website for MeowRTC by 15-03-2015 <br> (extended to 25-03-2015) <br>
-<b>Status [T21] - 50% complete</b><br>
+<b>Status [T21] - 100% complete</b><br>
 [T22] Finish MeshCentral self-learning by 27-02-2015 (No extension) <br>
 <b>Status [T22] - 100% complete (on-time... kudos!) </b><br>
 [T23] Build (or Draw) MeowRTC architecture by 01-03-2015 <br>
