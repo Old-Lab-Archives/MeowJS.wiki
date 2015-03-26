@@ -103,15 +103,23 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T29 extended] - 100% complete </b><br>
 [T30] Pre-release a newer version by 18-03-2015 <br> (extended to 26-03-2015) <br>
 <b>Status [T30] - delayed (due to laptop repair) </b> <br>
-<b>Status [T30 extended] - </b><br>
+<b>Status [T30 extended] - 1% complete </b><br>
+[T31] Complete adding links to [ashumeow/ashumeow] by 29-03-2015 <br>
+<b>Status [T31] - </b><br>
+[T32] Must complete project progress upto 29th Mar by 29-03-2015 <br>
+<b>Status [T32] - </b><br>
+[T33] Must update the project site (by 29-03-2015) <br>
+<b>Status [T33] - </b><br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts, specs & everything by 19-03-2015 <br> (extended to 27-03-2015) <br>
-<b>Status [S1] - 15% complete</b><br>
+<b>Status [S1] - 25% complete</b><br>
 [S2] Drink-up all WebRTC practical syntaxes by 20-03-2015 (extended to 28-03-2015) <br>
-<b>Status [S2] - 5% complete</b><br>
+<b>Status [S2] - 10% complete</b><br>
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
 <b>Status [S3] - 100% complete</b><br>
+[S4] Finish reading all targeted research papers by 29-03-2015 <br>
+<b>Status [S4] - </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
@@ -119,4 +127,6 @@ Review 2 -- March (presented on Mar 10th before deadline) [<b><a href="https://d
 Review 3 -- April <br>
 Deadline to complete project -- April 15th <br>
 University review -- May 1st week <br>
+<b>Status:</b> Implementation already over within review-2 itself. <br>
+<b>Pending:</b> Final-paper publication and masters project documentation.
 <br>
