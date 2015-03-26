@@ -13,7 +13,7 @@ Stage 5 : <br>
 (a) Implementation --- [7] [6] <br>
 (b) Documentation --- [7] <br>
 Stage 6 : Performance Analysis & Results --- [7] <br>
-Stage 7 : Version Release --- [Pre v0.0.1], [Pre v0.0.2], [Pre v0.0.3], [Pre v0.0.4] <br>
+Stage 7 : Version Release --- [Pre v0.0.1, v0.0.2, v0.0.3, v0.0.4, v0.0.5] <br>
 Stage 8 : Website building --- [6] <br>
 Stage 9 : Website Documentation --- <br>
 Stage 10 : Final Documentation --- [7] <br>
@@ -103,7 +103,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T29 extended] - 100% complete </b><br>
 [T30] Pre-release a newer version by 18-03-2015 <br> (extended to 26-03-2015) <br>
 <b>Status [T30] - delayed (due to laptop repair) </b> <br>
-<b>Status [T30 extended] - 1% complete </b><br>
+<b>Status [T30 extended] - 100% complete </b><br>
 [T31] Complete adding links to [ashumeow/ashumeow] by 29-03-2015 <br>
 <b>Status [T31] - </b><br>
 [T32] Must complete project progress upto 29th Mar by 29-03-2015 <br>
