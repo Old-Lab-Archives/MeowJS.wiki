@@ -113,7 +113,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts & its specs by 19-03-2015 <br> (extended to 27-03-2015) <br>
-<b>Status [S1] - 50% complete</b><br>
+<b>Status [S1] - 100% complete</b><br>
 [S2] Drink-up all WebRTC practical syntaxes by 20-03-2015 (extended to 28-03-2015) <br>
 <b>Status [S2] - 10% complete</b><br>
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
