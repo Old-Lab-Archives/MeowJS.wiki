@@ -105,11 +105,11 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T30] - delayed (due to laptop repair) </b> <br>
 <b>Status [T30 extended] - 100% complete </b><br>
 [T31] Complete adding links to [ashumeow/ashumeow] by 29-03-2015 <br>
-<b>Status [T31] - 50% complete</b><br>
+<b>Status [T31] - 100% complete on-time...kudos! </b><br>
 [T32] Must complete project progress upto 29th Mar by 29-03-2015 <br>
-<b>Status [T32] - </b><br>
+<b>Status [T32] - completed (on-time... kudos!) </b><br>
 [T33] Must update the project site (by 29-03-2015) <br>
-<b>Status [T33] - </b><br>
+<b>Status [T33] - completed (on-time...kudos!) </b><br>
 <br>
 <b>Self-Study Tasks:-</b> <br>
 [S1] Eat-up all WebRTC concepts & its specs by 19-03-2015 <br> (extended to 27-03-2015) <br>
@@ -119,7 +119,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
 <b>Status [S3] - 100% complete</b><br>
 [S4] Finish reading all targeted research papers by 29-03-2015 <br>
-<b>Status [S4] - 5% complete</b><br>
+<b>Status [S4] - 10% complete</b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
