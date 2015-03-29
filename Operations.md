@@ -105,7 +105,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Status [T30] - delayed (due to laptop repair) </b> <br>
 <b>Status [T30 extended] - 100% complete </b><br>
 [T31] Complete adding links to [ashumeow/ashumeow] by 29-03-2015 <br>
-<b>Status [T31] - 10% complete</b><br>
+<b>Status [T31] - 50% complete</b><br>
 [T32] Must complete project progress upto 29th Mar by 29-03-2015 <br>
 <b>Status [T32] - </b><br>
 [T33] Must update the project site (by 29-03-2015) <br>
