@@ -13,7 +13,7 @@ Stage 5 : <br>
 (a) Implementation --- [7] [6] <br>
 (b) Documentation --- [7] <br>
 Stage 6 : Performance Analysis & Results --- [7] <br>
-Stage 7 : Version Release --- [Pre v0.0.1, v0.0.2, v0.0.3, v0.0.4, v0.0.5] <br>
+Stage 7 : Version Release --- [Pre v0.0.1, v0.0.2, v0.0.3, v0.0.4, v0.0.5, v0.0.6] <br>
 Stage 8 : Website building --- [6] <br>
 Stage 9 : Website Documentation --- <br>
 Stage 10 : Final Documentation --- [7] <br>
@@ -26,7 +26,7 @@ Stage 11 : Research Publication (upto final stage) --- [7]
 [4] - Finished <br>
 [5] - Stuck <br>
 [6] - In-development <br>
-[7] - Completed
+[7] - Finished
 <br> <br>
 Expansions: <br>
 [1] => MeowJS (Geek-Research-Lab/MeowJS) <br>
@@ -128,5 +128,5 @@ Review 3 -- April <br>
 Deadline to complete project -- April 15th <br>
 University review -- May 1st week <br>
 <b>Status:</b> Implementation already over within review-2 itself. <br>
-<b>Pending:</b> Final-paper publication and masters project documentation.
+<b>Pending:</b> Final-paper submission and masters project documentation.
 <br>
