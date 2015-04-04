@@ -17,7 +17,7 @@ Stage 7 : Version Release --- [Pre v0.0.1, v0.0.2, v0.0.3, v0.0.4, v0.0.5] <br>
 Stage 8 : Website building --- [6] <br>
 Stage 9 : Website Documentation --- <br>
 Stage 10 : Final Documentation --- [7] <br>
-Stage 11 : Research Publication (upto final stage) ---
+Stage 11 : Research Publication (upto final stage) --- [7]
 <br><br>
 <b>Status: </b> <br>
 [1] - Stuck <br>
@@ -119,7 +119,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [S3] Do an overview study on all frameworks as possible by 02-03-2015 <br>
 <b>Status [S3] - 100% complete</b><br>
 [S4] Finish reading all targeted research papers by 29-03-2015 <br>
-<b>Status [S4] - 10% complete</b><br>
+<b>Status [S4] - completed (on 02-04-2015) </b><br>
 <br>
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
