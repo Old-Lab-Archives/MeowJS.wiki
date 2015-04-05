@@ -128,5 +128,5 @@ Review 3 -- April <br>
 Deadline to complete project -- April 15th <br>
 University review -- May 1st week <br>
 <b>Status:</b> Implementation already over within review-2 itself. <br>
-<b>Pending:</b> Final-paper submission and masters project documentation.
+<b>Pending:</b> masters project documentation.
 <br>
