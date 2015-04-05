@@ -33,3 +33,5 @@ Some random scribbles... :-1: <br>
 16 NAT - <a href="http://www.cisco.com/c/en/us/support/docs/ip/network-address-translation-nat/26704-nat-faq-00.html">FAQ</a>...<a href="http://www.cisco.com/c/en/us/support/docs/ip/network-address-translation-nat/6209-5.html">operations</a>...<a href="http://think-like-a-computer.com/2011/09/16/types-of-nat/">types</a>...<a href="http://think-like-a-computer.com/2011/09/19/symmetric-nat/">symmetric NAT</a>... src- <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Architecture/Connectivity">arch</a>...<a href="http://mozilla.github.io/webrtc-landing/">..</a><br>
 <br>
 17 RT<a href="https://lists.w3.org/Archives/Public/public-web-perf/2015Feb/0059.html">...</a>NT<br>
+<br>
+18. webperf <a href="https://www.igvita.com/slides/2012/web-performance-for-the-curious/#1">curious</a><br>
