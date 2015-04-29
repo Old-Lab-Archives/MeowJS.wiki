@@ -129,7 +129,7 @@ Deadline to complete project -- April 15th -- <b>(Finished on March itself)</b> 
 Deadline to complete project documentation draft - April 29-30th - <b>Finished</b><br>
 University review -- May 2nd week <br>
 <b>Status:</b> Finished<br>
-<br><br>
+<br>
 <b>Final pending works:-</b> <br>
 -- Binding the final project doc. after verification. <br>
 -- Final slides prep.
