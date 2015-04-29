@@ -124,9 +124,8 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 <b>Phase-2 cycle (December 2014 till present)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
 Review 2 -- March (presented on Mar 10th before deadline) [<b><a href="https://docs.google.com/presentation/d/1vJ7xRWD0Ol6ebh6Vsb5fFtXYhDxOVPqBjHjw7pizFMw/edit?usp=sharing">View Slides</a></b>]<br>
-Review 3 -- April <br>
-Deadline to complete project -- April 15th <br>
-University review -- May 1st week <br>
-<b>Status:</b> Implementation already over within review-2 itself. <br>
-<b>Pending:</b> masters project documentation.
-<br>
+Review 3 -- April - Not required to present since implementation on 2nd review itself<br>
+Deadline to complete project -- April 15th -- <b>(Finished on March itself)</b> <br>
+Deadline to complete project documentation draft - April 29-30th - <b>Finished</b><br>
+University review -- May 2nd week <br>
+<b>Status:</b> Finished<br>
