@@ -121,7 +121,7 @@ Note: <a href="http://info.meshcentral.com/">This experiment</a> is for self-lea
 [S4] Finish reading all targeted research papers by 29-03-2015 <br>
 <b>Status [S4] - completed (on 02-04-2015) </b><br>
 <br>
-<b>Phase-2 cycle (December 2014 till present)</b> <br>
+<b>Phase-2 cycle (December 2014 till May 2015)</b> <br>
 Review 1 -- February (presented on Feb 20th before deadline) <br>
 Review 2 -- March (presented on Mar 10th before deadline) [<b><a href="https://docs.google.com/presentation/d/1vJ7xRWD0Ol6ebh6Vsb5fFtXYhDxOVPqBjHjw7pizFMw/edit?usp=sharing">View Slides</a></b>]<br>
 Review 3 -- April - Not required to present since implementation on 2nd review itself<br>
