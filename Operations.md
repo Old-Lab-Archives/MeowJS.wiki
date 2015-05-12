@@ -127,9 +127,5 @@ Review 2 -- March (presented on Mar 10th before deadline) [<b><a href="https://d
 Review 3 -- April - Not required to present since implementation was shown on 2nd review itself)<br>
 Deadline to complete project -- April 15th -- <b>(Finished on March itself)</b> <br>
 Deadline to complete project documentation draft - April 29-30th - <b>Finished</b><br>
-University review -- May 2nd week <br>
+University review -- May 2nd week (<b>May 12th - Finished</b>) <br>
 <b>Status:</b> Finished<br>
-<br>
-<b>Final pending works:-</b> <br>
--- Binding the final project doc. after verification. <br>
--- Final slides prep.
