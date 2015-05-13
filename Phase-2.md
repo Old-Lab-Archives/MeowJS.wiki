@@ -21,7 +21,7 @@ Oh Oh... That tweeter is a <a href="https://plus.google.com/+IlyaGrigorik/about"
 That googly boogly was a cute <a href="https://www.udacity.com/course/website-performance-optimization--ud884">teacher</a> too... Well, an all-rounder! =D <br><br>
 There are also many too... <br>
 Watch "compressor head series" from a Googly Boogly in youtube... =) <br>
-Play with PSI built by a Googly engineer... i used it in phase 1.. <br>
+Play with PSI built by a Googly engineer... i used it in <a href="https://github.com/Geek-Research-Lab/MeowJS/wiki/MTech-Phase1">Phase-1</a>.. <br>
 Try BigQuery playing with HTTPArchive...<br>
 Oh check my <a href="http://geekresearchlab.net/mtechproject/">old blogging</a>... <br>
 And my <a href="http://windowsgeekpro.in/ashumeow">new thingy</a> will be active soon... Just dedicating myself to new learning stuffs and will be updated soon.. Just keep checking my github and twitter... Trying to keep my twitter more professional.. My github thingy is already in good form.. And i got G+ too ;) And a website too... Then...hmmm... i don't know.. =P
