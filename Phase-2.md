@@ -5,8 +5,23 @@
 <br>
 [3] Main documentation </b>--- What is the most saddest thing? When you present alone when nobody is there and that main externals person never watches even one slide that you're presenting and falls asleep. But, you still keep presenting to the walls. This is what we get in-return when we present our original work. Always carries insults. Even tried to ignore the demo i was showing. No professor appreciates original works. I don't know whether i will get MTech degree itself due to arrears. My future is lost. Anyways, I'm sharing my whole boring 1-year work. Maybe, there will be someone who won't fall asleep while seeing it. <a href="http://geekresearchlab.net/meowrtc-college/Works.zip">DOWNLOAD IT (Link updated)</a> and you can find my final slides in <code>Works/mtech-phase2/implementation/3 - final-ppt</code>. Hope it helps someone! <br>
 <br>
+<b>Credits:</b><br>
 If you're lost in life, then read this book --> <a href="http://chimera.labs.oreilly.com/books/1230000000545">click here</a> -- it's a good reference book too that saved me in giving a good guidance how-to proceed with where-we-are and it helps in giving a footprint to go forward. =) It's also worth to purchase if you got some money. <br>
-<br>
 If you're someone like me who love to be innovative/creative, but getting so many arrears in college and having worst academics carrying lot of pain... then you must this video --> <a href="http://lanyrd.com/2010/gogaruco/scbtdh/">click here</a><br>
-The speaker beautifully explains the difference between normal people who actually do learning (vs) compression. Woo! I found that i have compressed memory. Oh! And also, the inspirational way of getting started with machine learning. =)
+That writer spoke as a <a href="http://ashumeow.github.io/ig/">speaker</a> who beautifully explains the difference between normal people who actually do learning (vs) compression. Woo! I found that i have compressed memory. Oh! And also, the inspirational way of getting started with machine learning. =)
 <br>
+And if you like that speaker's video, then watch all his videos ---> <a href="http://lanyrd.com/profile/igrigorik/video/">click here</a>...<br>
+If you like all the speaker's videos, then read all his posts ---> <a href="https://www.igvita.com/archives/">click here</a>...<br>
+Sadly, i am not good in ruby... But if you're good in ruby, then play <a href="http://www.vimgolf.com/">with his vimgolf</a>.<br>
+If you like playing with his vimgolf, then that speaker was a developer who built repos too ---> <a href="https://github.com/igrigorik?tab=repositories">click here</a>...<br>
+Also, that developer was a <a href="https://flickr.com/photos/ig/">photographer</a>.<br>
+That photographer was also a <a href="http://www.amazon.com/gp/cdp/member-reviews/A2MGUNKW1ANLT5/">reader</a> too.. <br>
+That reader does <a href="https://twitter.com/igrigorik/with_replies">tweeting</a> too. <br>
+Oh Oh... That tweeter is a <a href="https://plus.google.com/+IlyaGrigorik/about">googly boogly</a> too... <br>
+That googly boogly was a cute <a href="https://www.udacity.com/course/website-performance-optimization--ud884">teacher</a> too... Well, an all-rounder! =D <br><br>
+There are also many too... <br>
+Watch "compressor head series" from a Googly Boogly in youtube... =) <br>
+Play with PSI built by a Googly engineer... i used it in phase 1.. <br>
+Try BigQuery playing with HTTPArchive...<br>
+Oh check my <a href="http://geekresearchlab.net/mtechproject/">old blogging</a>... <br>
+And my <a href="http://windowsgeekpro.in/ashumeow">new thingy</a> will be active soon... Just dedicating myself to new learning stuffs and will be updated soon.. Just keep checking my github and twitter... Trying to keep my twitter more professional.. My github thingy is already in good form.. And i got G+ too ;) And a website too... Then...hmmm... i don't know.. =P
