@@ -19,5 +19,5 @@ Conclusion: Project successfully finished. <br>
 During the mid of phase-1, a simple Javascript library was built with clean codes and implemented (which is a web network framework focussed on performance) known as MeowJS, but it required more time and so, it couldn't satisfy the time limit to phase-2. So, it was stopped during the beginning of phase-2. <br><br>
 <b>DOWNLOAD ENTIRE MTech PROJECT --> <a href="http://geekresearchlab.net/mtechproject/MTech-Project.zip">CLICK HERE</a> </b><br>
 Additional downloads are available under MTech Thesis Phase-1 and MTech Phase-2 above in the college level section. <br>
-For source codes, browse in and around through all my owned repositories. I built around 10 repositories specially for my MTech project. Few of them will be found under branches since i didn't wanted to create additional repository for it.<br>
+For source codes, browse in and around through all my owned repositories. I built around 20 repositories specially for my MTech project. Few of them will be found under branches since i didn't wanted to create additional repository for it.<br>
 If you find my works valuable, then you can cite them or credit them in your references. :)
